@@ -1,0 +1,38 @@
+# Sources
+
+The guide pages are built from these handouts, signs and notices at Isha Institute of Inner-sciences (iii), photographed in December 2026. Click any photo to open it full size. Where these disagree, see [Open questions](open-questions.md).
+
+## Daily schedules
+
+**Daily Schedule for Visitors** (sign at the Welcome Center)
+[![Daily Schedule for Visitors](photos/2026-12-13-visitor-daily-schedule-sign.jpg)](photos/2026-12-13-visitor-daily-schedule-sign.jpg)
+
+**Daily Schedule & Guidelines** (volunteer handout: schedule, sadhana, dress, food)
+[![Daily Schedule and Guidelines](photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg)](photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg)
+
+**Ashram Daily Schedule** (apartment resident packet, "About Isha Institute of Inner-sciences")
+[![About Isha Institute of Inner-sciences](photos/2026-12-13-about-iii-packet-page.jpg)](photos/2026-12-13-about-iii-packet-page.jpg)
+[![Ashram Daily Schedule close-up](photos/2026-12-13-ashram-daily-schedule-closeup.jpg)](photos/2026-12-13-ashram-daily-schedule-closeup.jpg)
+
+**Meal Timings** (sign)
+[![Meal Timings](photos/2026-12-13-meal-timings-sign.jpg)](photos/2026-12-13-meal-timings-sign.jpg)
+
+## Guidelines
+
+**Volunteer guidelines: medical, driving, time off, after-hours, games, walking, phones**
+[![Volunteer guidelines](photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg)](photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg)
+
+**Volunteer guidelines: relationships, disputes, campus regulations**
+[![Relationships and campus regulations](photos/2026-12-13-volunteer-guidelines-relationships-regulations.jpg)](photos/2026-12-13-volunteer-guidelines-relationships-regulations.jpg)
+
+## Campus, programs and check-in
+
+**Campus map**
+[![Campus map](photos/2026-12-13-campus-map-sign.jpg)](photos/2026-12-13-campus-map-sign.jpg)
+[![Campus map close-up](photos/2026-12-13-campus-map-closeup.jpg)](photos/2026-12-13-campus-map-closeup.jpg)
+
+**Programs flyer, December – March**
+[![Programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)
+
+**Welcome Center check-in screen**
+[![Check-in screen](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)

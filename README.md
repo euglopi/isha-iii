@@ -1,0 +1,9 @@
+# Living at Isha Institute of Inner-sciences
+
+A knowledge base for anyone staying at, volunteering at or planning to live at Isha Institute of Inner-sciences (iii) in McMinnville, Tennessee, gathered from the handouts and signs on campus and Isha's websites. It's unofficial and things change, so confirm anything important at the Welcome Center.
+
+- [Daily schedule](guide/daily-schedule.md)
+- [Rules and customs](guide/rules-and-customs.md)
+- [Contacts and links](guide/contacts-and-links.md)
+- [Campus and programs](guide/campus-and-programs.md)
+- [Sources](sources/README.md) and [open questions](sources/open-questions.md), where sources disagree

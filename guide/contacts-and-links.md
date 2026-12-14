@@ -1,0 +1,37 @@
+# Contacts and links
+
+## Contacts
+
+| Who | For | Contact |
+| --- | --- | --- |
+| Welcome Center | Check-in, meal tickets, questions, hiking and vehicle approval | (931) 668-1900; WhatsApp (931) 314-6874 |
+| Isha support | Visit requests, Isha profile or program record problems | https://support.ishafoundation.org |
+| Living Isha | Living at iii: studios, apartments, homes, tours | yogiccity@ishausa.org, iii.community@ishausa.org, (931) 444-3795 (9 AM – 9 PM CT); applications: livingisha@ishausa.org |
+| Short-Term Kshetragna team | Short stays of up to 27 days | short.term.kshetragna@ishausa.org |
+| Human Potential (HP) team | Volunteering | iii.humanpotential@ishausa.org |
+| Emergency | iii doesn't provide health care | **911** |
+
+Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
+
+## Visiting
+
+- [Isha Institute of Inner-sciences](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences-usa) and [how to get there](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences-usa/how-to-get-there)
+- [Day visit sign-up and meal pre-purchase](https://prs.ishausa.org/iii/dayvisit)
+- [Overnight stays (Adiyogi Darshan)](https://isha.us/adiyogi-darshan)
+- Airport shuttle: [group shuttle booking](https://prs.innerengineering.com/ieo/newadmin/forms/shuttleBk.php); departures from iii: [prs.ishausa.org/iii/shuttledep](https://prs.ishausa.org/iii/shuttledep)
+- [Isha Life shop](https://www.ishalife.com/usa/)
+
+## Volunteering
+
+- [Volunteer at iii](https://isha.sadhguru.org/us/en/volunteer/isha-institute-inner-sciences-usa) and [iii volunteering opportunities](https://ishausa.org/iii-volunteering)
+- [Volunteer intro video](https://isha.us/iii-volunteer)
+- [Volunteer portal](https://isha.us/living-isha-vol): create a profile, then apply for opportunities
+
+## Living at iii
+
+- [Living Isha](https://isha.sadhguru.org/us/en/living-isha) and its [interest form](https://livingisha.odoo.com/living_isha)
+- [Living Isha guided tour sign-up](https://prs.ishausa.org/iii/living-isha-guided-tours)
+- [Living Isha webinars and Open Hours](https://sites.google.com/ishausa.org/living-isha-webinars)
+- [Short-Term Kshetragna application](https://isha.us/shortterm) (for those initiated into Shambhavi Mahamudra Kriya)
+
+Sources: Isha websites (Dec 2026), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), Apartment User Guide (Aug 2025), Isha team emails (2026).
