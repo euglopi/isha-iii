@@ -21,14 +21,14 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - Airport shuttle: [group shuttle booking](https://prs.innerengineering.com/ieo/newadmin/forms/shuttleBk.php); departures from iii: [prs.ishausa.org/iii/shuttledep](https://prs.ishausa.org/iii/shuttledep)
 - [Isha Life shop](https://www.ishalife.com/usa/)
 - Other rides listed on [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026):
-  - UCHRA shuttle, Nashville airport: $11 a person each way, weekdays only; book 48+ hours ahead at (931) 473-6652, ask for the Transportation Department; makes several stops
+  - UCHRA shuttle, Nashville airport: $11 a person each way, weekdays only; the only UCHRA ride to or from iii; book 72 hours ahead at (931) 473-6652, ask for the Transportation Department; makes several stops
   - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 a trip, 3% card fee
   - Uber: about $95–$110 from Nashville, about $60 from Chattanooga
   - Groome Transportation, Atlanta airport to Chattanooga: $45 a passenger; (800) 896-9928; you still need a ride from Chattanooga
 - Rides around Warren County: UCHRA (Upper Cumberland Human Resource Agency) public transit, (931) 473-6652
-  - Door-to-door van anywhere in the county, including iii: $2 one-way; call ahead to schedule ([fare card, Sept 2024](https://ucpublictransit.com/wp-content/uploads/2024/12/Warren-Card-2024.pdf))
+  - Door-to-door van around McMinnville and other towns, not to or from iii: $2 one-way; book 72 hours ahead (as of Dec 2026)
   - Go Upper Cumberland bus routes in McMinnville: $1 a ride, $3 day pass
-- Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000; 110 S Court Square, McMinnville; local rides, airport transfers, long distance; book ahead
+- Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000 (texting is fine); 110 S Court Square, McMinnville; $50 each way between iii and McMinnville (Dec 2026); books up for the day, so schedule ahead
 
 ## Volunteering
 
