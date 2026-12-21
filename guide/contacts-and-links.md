@@ -20,6 +20,11 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - [Overnight stays (Adiyogi Darshan)](https://isha.us/adiyogi-darshan)
 - Airport shuttle: [group shuttle booking](https://prs.innerengineering.com/ieo/newadmin/forms/shuttleBk.php); departures from iii: [prs.ishausa.org/iii/shuttledep](https://prs.ishausa.org/iii/shuttledep)
 - [Isha Life shop](https://www.ishalife.com/usa/)
+- Other rides listed on [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026):
+  - UCHRA shuttle, Nashville airport: $11 a person each way, weekdays only; book 48+ hours ahead at (931) 473-6652, ask for the Transportation Department; makes several stops
+  - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 a trip, 3% card fee
+  - Uber: about $95–$110 from Nashville, about $60 from Chattanooga
+  - Groome Transportation, Atlanta airport to Chattanooga: $45 a passenger; (800) 896-9928; you still need a ride from Chattanooga
 
 ## Volunteering
 
