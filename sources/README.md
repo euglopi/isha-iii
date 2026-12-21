@@ -36,3 +36,8 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 
 **Welcome Center check-in screen**
 [![Check-in screen](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)
+
+## Getting here
+
+**Drivers and ride services list** (from Isha, Dec 2026)
+[![Drivers and ride services list](photos/2026-12-21-isha-drivers-list.jpg)](photos/2026-12-21-isha-drivers-list.jpg)

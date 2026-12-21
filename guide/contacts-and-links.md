@@ -30,6 +30,26 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
   - Go Upper Cumberland bus routes in McMinnville: $1 a ride, $3 day pass
 - Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000 (texting is fine); 110 S Court Square, McMinnville; $50 each way between iii and McMinnville, $135 to Nashville or Chattanooga for up to 2 people (Dec 2026); books up for the day, so schedule ahead
 
+## Drivers and ride services
+
+Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no agreement with any of them. Usual one-way rates from iii:
+
+| Name | Phone | To Nashville | To Chattanooga | To Atlanta |
+| --- | --- | --- | --- | --- |
+| David A. Frye | (423) 435-1080 | $150 | $80 | $250 |
+| McMinnville Ashram Rides (Deborah) | (423) 716-3365 | $150 one rider, $90 each for 2 | $80 one rider | $300 |
+| UCHRA public shuttle | (931) 473-6652, ask for the Transportation Department | $11 cash; weekdays only; book 72 hours ahead | May not be possible | — |
+| Gordon S. Meyers | (509) 846-4421 | — | $75 | — |
+| Candi Clark | (423) 503-2797 | $150 | — | — |
+| Tommie Gowdy | (423) 364-2530 | $200 | $100 | — |
+| Choice Transportation (also local) | (931) 259-7000 | $135, up to 2 people | $135, up to 2 people | — |
+| Tim Nickel | (971) 352-9071 | $120 | $100 | — |
+| Suraj Dalwadi | (281) 659-4979 | $150 | $80 | — |
+| Jack (Just-A-Ride) (also local) | (931) 314-2451 | $150 | $120 | — |
+| Thomas Hill | (346) 408-4576 | $120 | $80 | — |
+| Carlos J. Harrison | (423) 486-8311 | $150 | $80 | $300 |
+| Nooga Taxi | (423) 458-2701 | — | $108 or about $98<br>[Sources disagree](../sources/open-questions.md#s11): drivers list $108, Isha's travel page $98 | — |
+
 ## Volunteering
 
 - [Volunteer at iii](https://isha.sadhguru.org/us/en/volunteer/isha-institute-inner-sciences-usa) and [iii volunteering opportunities](https://ishausa.org/iii-volunteering)
@@ -43,4 +63,4 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - [Living Isha webinars and Open Hours](https://sites.google.com/ishausa.org/living-isha-webinars)
 - [Short-Term Kshetragna application](https://isha.us/shortterm) (for those initiated into Shambhavi Mahamudra Kriya)
 
-Sources: Isha websites (Dec 2026), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), Apartment User Guide (Aug 2025), Isha team emails (2026).
+Sources: Isha websites (Dec 2026), [Isha drivers list](../sources/photos/2026-12-21-isha-drivers-list.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), Apartment User Guide (Aug 2025), Isha team emails (2026).
