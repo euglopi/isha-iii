@@ -28,6 +28,7 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - Rides around Warren County: UCHRA (Upper Cumberland Human Resource Agency) public transit, (931) 473-6652
   - Door-to-door van anywhere in the county, including iii: $2 one-way; call ahead to schedule ([fare card, Sept 2024](https://ucpublictransit.com/wp-content/uploads/2024/12/Warren-Card-2024.pdf))
   - Go Upper Cumberland bus routes in McMinnville: $1 a ride, $3 day pass
+- Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000; 110 S Court Square, McMinnville; local rides, airport transfers, long distance; book ahead
 
 ## Volunteering
 
