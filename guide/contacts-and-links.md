@@ -45,7 +45,7 @@ Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no 
 | Choice Transportation | (931) 259-7000 | $135, up to 2 people | $135, up to 2 people | — | $50 each way; books up, schedule ahead; texting is fine |
 | Tim Nickel | (971) 352-9071 | $120 | $100 | — | $30 each way; pickup within about 30 minutes; knows the Welcome Center and residential buildings |
 | Suraj Dalwadi | (281) 659-4979 | $150 | $80 | — | — |
-| Jack (Just-A-Ride) | (931) 314-2451 | $150 | $120 | — | Available; price not listed |
+| Jack (Just-A-Ride) | (931) 314-2451 | $150 | $120 | — | $50 each way; can reach iii on about 30 minutes' notice if he's free |
 | Thomas Hill | (346) 408-4576 | $120 | $80 | — | — |
 | Carlos J. Harrison | (423) 486-8311 | $150 | $80 | $300 | — |
 | Nooga Taxi | (423) 458-2701 | — | $108 or about $98<br>[Sources disagree](../sources/open-questions.md#s11): drivers list $108, Isha's travel page $98 | — | — |
