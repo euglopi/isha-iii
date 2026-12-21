@@ -25,6 +25,9 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
   - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 a trip, 3% card fee
   - Uber: about $95–$110 from Nashville, about $60 from Chattanooga
   - Groome Transportation, Atlanta airport to Chattanooga: $45 a passenger; (800) 896-9928; you still need a ride from Chattanooga
+- Rides around Warren County: UCHRA (Upper Cumberland Human Resource Agency) public transit, (931) 473-6652
+  - Door-to-door van anywhere in the county, including iii: $2 one-way; call ahead to schedule ([fare card, Sept 2024](https://ucpublictransit.com/wp-content/uploads/2024/12/Warren-Card-2024.pdf))
+  - Go Upper Cumberland bus routes in McMinnville: $1 a ride, $3 day pass
 
 ## Volunteering
 
