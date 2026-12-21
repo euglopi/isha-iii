@@ -22,13 +22,13 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - [Isha Life shop](https://www.ishalife.com/usa/)
 - Other rides listed on [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026):
   - UCHRA shuttle, Nashville airport: $11 a person each way, weekdays only; the only UCHRA ride to or from iii; book 72 hours ahead at (931) 473-6652, ask for the Transportation Department; makes several stops
-  - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 a trip, 3% card fee
+  - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 or $108 a trip ([Sources disagree](../sources/open-questions.md#s11): Isha's travel page $98, Isha's drivers list $108), 3% card fee
   - Uber: about $95–$110 from Nashville, about $60 from Chattanooga
   - Groome Transportation, Atlanta airport to Chattanooga: $45 a passenger; (800) 896-9928; you still need a ride from Chattanooga
 - Rides around Warren County: UCHRA (Upper Cumberland Human Resource Agency) public transit, (931) 473-6652
   - Door-to-door van around McMinnville and other towns, not to or from iii: $2 one-way; book 72 hours ahead (as of Dec 2026)
   - Go Upper Cumberland bus routes in McMinnville: $1 a ride, $3 day pass
-- Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000 (texting is fine); 110 S Court Square, McMinnville; $50 each way between iii and McMinnville (Dec 2026); books up for the day, so schedule ahead
+- Local car service: [Choice Transportation](https://www.choicetransporttn.com/), (931) 259-7000 (texting is fine); 110 S Court Square, McMinnville; $50 each way between iii and McMinnville, $135 to Nashville or Chattanooga for up to 2 people (Dec 2026); books up for the day, so schedule ahead
 
 ## Volunteering
 

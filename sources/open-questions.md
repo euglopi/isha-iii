@@ -14,3 +14,9 @@ Where handouts, signs or Isha teams disagree, every version is listed here with 
 | <a id="s6"></a>S6 | Evening Abode for residents | 8:30–10 PM: ashram schedule. Abode closes at 8 PM for water offerings, then Arati and closing at 10 PM: volunteer schedule | Campus and programs |
 | <a id="s7"></a>S7 | Midday Devi Abhishekam | 12:40 PM: volunteer schedule, visitor schedule. 2:40 PM: [programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg) | Daily schedule, Campus and programs |
 | <a id="s10"></a>S10 | Linga Bhairavi opening | 6:30 AM: volunteer schedule. 8:30 AM: visitor schedule, programs flyer. Likely volunteers vs public | Campus and programs |
+
+## Rides
+
+| # | Topic | What each source says | Pages |
+| --- | --- | --- | --- |
+| <a id="s11"></a>S11 | Nooga Taxi fare, Chattanooga airport | About $98 a trip: [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026). $108: Isha's drivers list (Dec 2026, not posted) | Contacts and links |
