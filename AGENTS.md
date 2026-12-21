@@ -5,7 +5,7 @@ Knowledge base for people visiting, volunteering at or planning to live at Isha 
 ## Never put in this repo
 - Anyone's personal details: names of residents or their family, addresses, unit numbers, payments, application status, signatures, private emails.
 - Anything given only to residents (Short-Term Kshetragna, Living Isha, long-term volunteers) on arrival: resident forms and links, door and gate codes, WhatsApp groups, staff phone numbers and emails, and anything Isha teams said in private email or agreements. That goes in the private repo.
-- Use public signs, handouts, the check-in screen, the volunteer guidelines and Isha's websites, plus team contacts and links useful to visitors, volunteers and applicants. Apartment and unit care, resident forms and staff contacts belong in the private repo.
+- Use public signs, handouts, the check-in screen, the volunteer guidelines and Isha's websites, plus team contacts and links useful to visitors, volunteers and applicants. Anything Isha itself publishes is public, including people's names and numbers on it (e.g. its drivers list). Apartment and unit care, resident forms and staff contacts belong in the private repo.
 - No dated program lists; link to Isha's program calendars instead. Events and programs go on the Daily schedule; opening hours of places (campus, Abodes, shop) go on Campus and programs.
 
 ## Writing rules
