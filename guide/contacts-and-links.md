@@ -32,23 +32,23 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 
 ## Drivers and ride services
 
-Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no agreement with any of them. Usual one-way rates from iii:
+Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no agreement with any of them. Usual one-way rates from iii. Cheapest ride into McMinnville so far: Tim Nickel.
 
-| Name | Phone | To Nashville | To Chattanooga | To Atlanta |
-| --- | --- | --- | --- | --- |
-| David A. Frye | (423) 435-1080 | $150 | $80 | $250 |
-| McMinnville Ashram Rides (Deborah) | (423) 716-3365 | $150 one rider, $90 each for 2 | $80 one rider | $300 |
-| UCHRA public shuttle | (931) 473-6652, ask for the Transportation Department | $11 cash; weekdays only; book 72 hours ahead | May not be possible | — |
-| Gordon S. Meyers | (509) 846-4421 | — | $75 | — |
-| Candi Clark | (423) 503-2797 | $150 | — | — |
-| Tommie Gowdy | (423) 364-2530 | $200 | $100 | — |
-| Choice Transportation (also local) | (931) 259-7000 | $135, up to 2 people | $135, up to 2 people | — |
-| Tim Nickel | (971) 352-9071 | $120 | $100 | — |
-| Suraj Dalwadi | (281) 659-4979 | $150 | $80 | — |
-| Jack (Just-A-Ride) (also local) | (931) 314-2451 | $150 | $120 | — |
-| Thomas Hill | (346) 408-4576 | $120 | $80 | — |
-| Carlos J. Harrison | (423) 486-8311 | $150 | $80 | $300 |
-| Nooga Taxi | (423) 458-2701 | — | $108 or about $98<br>[Sources disagree](../sources/open-questions.md#s11): drivers list $108, Isha's travel page $98 | — |
+| Name | Phone | To Nashville | To Chattanooga | To Atlanta | iii to McMinnville (Dec 2026) |
+| --- | --- | --- | --- | --- | --- |
+| David A. Frye | (423) 435-1080 | $150 | $80 | $250 | — |
+| McMinnville Ashram Rides (Deborah) | (423) 716-3365 | $150 one rider, $90 each for 2 | $80 one rider | $300 | — |
+| UCHRA public shuttle | (931) 473-6652, ask for the Transportation Department | $11 cash; weekdays only; book 72 hours ahead | May not be possible | — | No ($2 rides cover McMinnville and other towns, not iii) |
+| Gordon S. Meyers | (509) 846-4421 | — | $75 | — | — |
+| Candi Clark | (423) 503-2797 | $150 | — | — | Based in Chattanooga; too far for local rides |
+| Tommie Gowdy | (423) 364-2530 | $200 | $100 | — | — |
+| Choice Transportation | (931) 259-7000 | $135, up to 2 people | $135, up to 2 people | — | $50 each way; books up, schedule ahead; texting is fine |
+| Tim Nickel | (971) 352-9071 | $120 | $100 | — | $30 each way; pickup within about 30 minutes; knows the Welcome Center and residential buildings |
+| Suraj Dalwadi | (281) 659-4979 | $150 | $80 | — | — |
+| Jack (Just-A-Ride) | (931) 314-2451 | $150 | $120 | — | Available; price not listed |
+| Thomas Hill | (346) 408-4576 | $120 | $80 | — | — |
+| Carlos J. Harrison | (423) 486-8311 | $150 | $80 | $300 | — |
+| Nooga Taxi | (423) 458-2701 | — | $108 or about $98<br>[Sources disagree](../sources/open-questions.md#s11): drivers list $108, Isha's travel page $98 | — | — |
 
 ## Volunteering
 
