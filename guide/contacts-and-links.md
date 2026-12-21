@@ -32,7 +32,7 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 
 ## Drivers and ride services
 
-Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no agreement with any of them. Usual one-way rates from iii. Cheapest ride into McMinnville so far: Tim Nickel.
+Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no agreement with any of them. Usual one-way rates from iii. For rides into McMinnville (Dec 2026): Tim Nickel $30 each way, Choice Transportation and Jack $50 each way; the others either didn't answer or cost more.
 
 | Name | Phone | To Nashville | To Chattanooga | To Atlanta | iii to McMinnville (Dec 2026) |
 | --- | --- | --- | --- | --- | --- |
