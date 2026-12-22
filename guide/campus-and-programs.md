@@ -16,7 +16,7 @@
 | Linga Bhairavi Abode | 8:30 AM – 1:20 PM and 4:20 – 8:20 PM ([Sources disagree](../sources/open-questions.md#s10): volunteer schedule says it opens at 6:30 AM) |
 | Mahima | May be closed during programs |
 | Sadhana hall | For sadhana before 5:00 AM |
-| Isha Life shop | 9:00 AM – 5:00 PM |
+| Isha Life shop | Sunday–Friday 9:00 AM – 4:00 PM; Saturday 9:00 AM – 5:00 PM |
 
 ## Campus map
 
