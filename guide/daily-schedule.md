@@ -9,12 +9,12 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 | 5:30 AM | Guru Pooja | Adiyogi Abode |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Adiyogi Abode |
 | 6:00–8:30 AM | Practices (sadhana) | Adiyogi Abode bricks or a classroom |
-| 10:00–11:00 or 11:30 AM, Mon–Fri<br>[Sources disagree](../sources/open-questions.md#s1) on weekday end: 11:30 on the signs, 11:00 on the residents' schedule | Brunch | Biksha hall |
-| 11:00–11:45 AM or 12:15–1:00 PM<br>[Sources disagree](../sources/open-questions.md#s2): visitor sign 11:00, residents' schedule 12:15 | Aumkar Meditation, ages 7+ | Classroom 2, Lower Abode |
+| The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 10:00–11:00 AM, Mon–Fri<br><br>The [meal timings sign](../sources/photos/2026-12-13-meal-timings-sign.jpg), [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) say 10:00–11:30 AM, Mon–Fri | Brunch | Biksha hall |
+| The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 11:00–11:45 AM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 12:15–1:00 PM | Aumkar Meditation, ages 7+ | Classroom 2, Lower Abode |
 | 11:00 AM–3:00 PM | Free yoga and meditation sessions |  |
 | 11:50 AM–12:00 PM | Guru Pooja | Adiyogi Abode |
-| 12:10–12:35 PM or 4:00–5:00 PM<br>[Sources disagree](../sources/open-questions.md#s3): visitor sign 12:10, residents' schedule 4:00 | Yoga Namaskar, ages 7+ | Classroom 2, Lower Abode |
-| 1:30–2:30 PM<br>[Unconfirmed](../sources/open-questions.md#s4): only on the residents' schedule | Isha Kriya | Lower Abode classroom |
+| The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 12:10–12:35 PM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 4:00–5:00 PM | Yoga Namaskar, ages 7+ | Classroom 2, Lower Abode |
+| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Lower Abode classroom |
 | 2:00–2:45 PM | Break, snack, Shoonya (volunteers) |  |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Lower Abode |
 | 4:00–5:00 PM | Games or walk (games end by 5) |  |
@@ -46,7 +46,7 @@ Devi offerings are available for purchase at the Abode reception
 | 9:45–10:45 AM, Saturday | Shambhavi Mahamudra Kriya practice corrections (Shambhavi initiation required) |  |
 | 10:00 AM–3:00 PM, Sat–Sun | Brunch | Biksha hall |
 | 1:00–2:00 PM, Sat–Sun | Guided hike | Starts at the Welcome Center |
-| 2:45 PM or 3:15–4:15 PM, Sat–Sun<br>[Sources disagree](../sources/open-questions.md#s5): residents' schedule 2:45, visitor sign 3:15 | Living Isha housing tour | Classroom 2, Lower Abode |
+| The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 2:45 PM, Sat–Sun<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg) and [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) (Dec 2026) say 3:15–4:15 PM, Sat–Sun | Living Isha housing tour | Classroom 2, Lower Abode |
 | 6:00–7:00 PM, Fri–Sun | Aarti at Adiyogi | Adiyogi Abode |
 | Some Sundays | Bonfire, announced in the campus group |  |
 

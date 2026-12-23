@@ -22,7 +22,7 @@ Isha Institute of Inner-sciences: 951 Isha Lane, McMinnville, TN 37110.
 - [Isha Life shop](https://www.ishalife.com/usa/)
 - Other rides listed on [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026):
   - UCHRA shuttle, Nashville airport: $11 a person each way, weekdays only; the only UCHRA ride to or from iii; book 72 hours ahead at (931) 473-6652, ask for the Transportation Department; makes several stops
-  - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), about $98 or $108 a trip ([Sources disagree](../sources/open-questions.md#s11): Isha's travel page $98, Isha's drivers list $108), 3% card fee
+  - Nooga Taxi, Chattanooga airport: (423) 458-2701; direct, no other stops; 20% off for Isha guests (mention "Isha"), 3% card fee<br><br>[Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) says about $98 a trip<br><br>[Isha's drivers list](../sources/photos/2026-12-21-isha-drivers-list.jpg) says $108 a trip
   - Uber: about $95–$110 from Nashville, about $60 from Chattanooga
   - Groome Transportation, Atlanta airport to Chattanooga: $45 a passenger; (800) 896-9928; you still need a ride from Chattanooga
 - Rides around Warren County: UCHRA (Upper Cumberland Human Resource Agency) public transit, (931) 473-6652
@@ -48,7 +48,7 @@ Drivers who serve the area regularly, as listed by Isha (Dec 2026). Isha has no 
 | Jack (Just-A-Ride) | (931) 314-2451 | $150 | $120 | — | $50 each way; can reach iii on about 30 minutes' notice if he's free |
 | Thomas Hill | (346) 408-4576 | $120 | $80 | — | — |
 | Carlos J. Harrison | (423) 486-8311 | $150 | $80 | $300 | — |
-| Nooga Taxi | (423) 458-2701 | — | $108 or about $98<br>[Sources disagree](../sources/open-questions.md#s11): drivers list $108, Isha's travel page $98 | — | — |
+| Nooga Taxi | (423) 458-2701 | — | [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) says about $98<br><br>[Isha's drivers list](../sources/photos/2026-12-21-isha-drivers-list.jpg) says $108 | — | — |
 
 ## Volunteering
 
