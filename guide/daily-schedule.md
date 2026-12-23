@@ -27,6 +27,8 @@ Meal tickets: buy at the Welcome Center, for the same day only.
 
 ## Linga Bhairavi (Devi) Abode
 
+Devi offerings are available for purchase at the Abode reception
+
 | Time | What |
 | --- | --- |
 | 6:30 AM<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) say 8:30 AM | Temple opens |
