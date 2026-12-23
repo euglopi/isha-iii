@@ -25,7 +25,7 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 
 Meal tickets: buy at the Welcome Center, for the same day only.
 
-## Linga Bhairavi Abode
+## Linga Bhairavi (Devi) Abode
 
 | Time | What |
 | --- | --- |
