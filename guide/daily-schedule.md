@@ -29,9 +29,9 @@ Meal tickets: buy at the Welcome Center, for the same day only.
 
 | Time | What |
 | --- | --- |
-| 6:30 AM or 8:30 AM<br>[Sources disagree](../sources/open-questions.md#s10): Devi Abode schedule and volunteer schedule 6:30, visitor sign and programs flyer 8:30 | Temple opens |
+| 6:30 AM<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) say 8:30 AM | Temple opens |
 | 7:40 AM | Morning Abhishekam |
-| 12:40 PM or 2:40 PM<br>[Sources disagree](../sources/open-questions.md#s7): Devi Abode schedule, visitor sign and volunteer schedule 12:40, programs flyer 2:40 | Afternoon Abhishekam |
+| 12:40 PM<br><br>The [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) says 2:40 PM | Afternoon Abhishekam |
 | 1:20 PM | Temple closes |
 | 4:20 PM | Temple reopens |
 | 7:40 PM | Evening Abhishekam, then SOI offering and Shayana Arathi |
