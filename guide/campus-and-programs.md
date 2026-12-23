@@ -13,7 +13,7 @@
 | --- | --- |
 | Campus for visitors | 8:30 AM – 8:00 PM daily; check in at the Welcome Center |
 | Adiyogi: The Abode of Yoga | 8:30 AM – 8:00 PM daily, year-round. Residents and volunteers from 5:00 AM, and again in the evening until 10:00 PM ([Sources disagree](../sources/open-questions.md#s6): residents' schedule says it reopens 8:30 PM, volunteer schedule says it closes at 8 PM for water offerings) |
-| Linga Bhairavi Abode | 6:30 AM or 8:30 AM – 1:20 PM and 4:20 – 8:20 PM ([Sources disagree](../sources/open-questions.md#s10): Devi Abode schedule and volunteer schedule 6:30, visitor sign and programs flyer 8:30); [full schedule](daily-schedule.md#linga-bhairavi-devi-abode) |
+| Linga Bhairavi Abode | 6:30 AM or 8:30 AM – 1:20 PM and 4:20 – 8:20 PM ([Sources disagree](../sources/open-questions.md#s10): Devi Abode schedule and volunteer schedule 6:30, visitor sign and programs flyer 8:30); [full schedule](daily-schedule.md#linga-bhairavi-abode) |
 | Mahima | May be closed during programs |
 | Sadhana hall | For sadhana before 5:00 AM |
 | Isha Life shop | Sunday–Friday 9:00 AM – 4:00 PM; Saturday 9:00 AM – 5:00 PM |
