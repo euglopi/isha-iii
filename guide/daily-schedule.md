@@ -6,24 +6,31 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 
 | Time | What | Where |
 | --- | --- | --- |
-| 5:30 AM | Guru Pooja | Adiyogi Abode |
-| 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Adiyogi Abode |
-| 6:00–8:30 AM | Practices (sadhana) | Adiyogi Abode bricks or a classroom |
 | The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 10:00–11:00 AM, Mon–Fri<br><br>The [meal timings sign](../sources/photos/2026-12-13-meal-timings-sign.jpg), [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) say 10:00–11:30 AM, Mon–Fri | Brunch | Biksha hall |
 | The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 11:00–11:45 AM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 12:15–1:00 PM | Aumkar Meditation, ages 7+ | Classroom 2, Lower Abode |
 | 11:00 AM–3:00 PM | Free yoga and meditation sessions |  |
-| 11:50 AM–12:00 PM | Guru Pooja | Adiyogi Abode |
 | The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 12:10–12:35 PM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 4:00–5:00 PM | Yoga Namaskar, ages 7+ | Classroom 2, Lower Abode |
 | 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Lower Abode classroom |
 | 2:00–2:45 PM | Break, snack, Shoonya (volunteers) |  |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Lower Abode |
 | 4:00–5:00 PM | Games or walk (games end by 5) |  |
 | 5:00–6:00 PM | Shower and practices (volunteers) |  |
-| 6:20–6:40 PM | Guru Pooja / Arati / Presence | Adiyogi Abode |
 | 7:00–8:00 PM | Dinner | Biksha hall |
-| 10:00 PM | Arati and closing; bedtime | Adiyogi Abode |
+| 10:00 PM | Bedtime |  |
 
 Meal tickets: buy at the Welcome Center, for the same day only.
+
+## Adiyogi Abode
+
+| Time | What |
+| --- | --- |
+| 5:30 AM | Guru Pooja |
+| 5:40–6:00 AM | Chant (Aum Namah Shivaya) |
+| 6:00–8:30 AM | Practices (sadhana), on the bricks or in a classroom |
+| 11:50 AM–12:00 PM | Guru Pooja |
+| 6:00–7:00 PM, Fri–Sun | Aarti |
+| 6:20–6:40 PM | Guru Pooja, Arati, Presence |
+| 10:00 PM | Arati and closing |
 
 ## Linga Bhairavi (Devi) Abode
 
@@ -47,7 +54,6 @@ Devi offerings are available for purchase at the Abode reception
 | 10:00 AM–3:00 PM, Sat–Sun | Brunch | Biksha hall |
 | 1:00–2:00 PM, Sat–Sun | Guided hike | Starts at the Welcome Center |
 | The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 2:45 PM, Sat–Sun<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg) and [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) (Dec 2026) say 3:15–4:15 PM, Sat–Sun | Living Isha housing tour | Classroom 2, Lower Abode |
-| 6:00–7:00 PM, Fri–Sun | Aarti at Adiyogi | Adiyogi Abode |
 | Some Sundays | Bonfire, announced in the campus group |  |
 
 ## For volunteers and residents
