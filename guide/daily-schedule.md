@@ -9,13 +9,11 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 | 5:30 AM | Guru Pooja | Adiyogi Abode |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Adiyogi Abode |
 | 6:00–8:30 AM | Practices (sadhana) | Adiyogi Abode bricks or a classroom |
-| 7:40 AM | Devi Abhishekam | Linga Bhairavi Abode |
 | 10:00–11:00 or 11:30 AM, Mon–Fri<br>[Sources disagree](../sources/open-questions.md#s1) on weekday end: 11:30 on the signs, 11:00 on the residents' schedule | Brunch | Biksha hall |
 | 11:00–11:45 AM or 12:15–1:00 PM<br>[Sources disagree](../sources/open-questions.md#s2): visitor sign 11:00, residents' schedule 12:15 | Aumkar Meditation, ages 7+ | Classroom 2, Lower Abode |
 | 11:00 AM–3:00 PM | Free yoga and meditation sessions |  |
 | 11:50 AM–12:00 PM | Guru Pooja | Adiyogi Abode |
 | 12:10–12:35 PM or 4:00–5:00 PM<br>[Sources disagree](../sources/open-questions.md#s3): visitor sign 12:10, residents' schedule 4:00 | Yoga Namaskar, ages 7+ | Classroom 2, Lower Abode |
-| 12:40–1:00 PM or 2:40 PM<br>[Sources disagree](../sources/open-questions.md#s7): visitor sign and volunteer schedule 12:40, programs flyer 2:40 | Abhishekam | Linga Bhairavi Abode |
 | 1:30–2:30 PM<br>[Unconfirmed](../sources/open-questions.md#s4): only on the residents' schedule | Isha Kriya | Lower Abode classroom |
 | 2:00–2:45 PM | Break, snack, Shoonya (volunteers) |  |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Lower Abode |
@@ -23,10 +21,21 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 | 5:00–6:00 PM | Shower and practices (volunteers) |  |
 | 6:20–6:40 PM | Guru Pooja / Arati / Presence | Adiyogi Abode |
 | 7:00–8:00 PM | Dinner | Biksha hall |
-| 7:40–7:55 PM | Abhishekam, Shayan Arati and closing | Linga Bhairavi Abode |
 | 10:00 PM | Arati and closing; bedtime | Adiyogi Abode |
 
 Meal tickets: buy at the Welcome Center, for the same day only.
+
+## Linga Bhairavi (Devi Abode)
+
+| Time | What |
+| --- | --- |
+| 6:30 AM or 8:30 AM<br>[Sources disagree](../sources/open-questions.md#s10): Devi Abode schedule and volunteer schedule 6:30, visitor sign and programs flyer 8:30 | Temple opens |
+| 7:40 AM | Morning Abhishekam |
+| 12:40 PM or 2:40 PM<br>[Sources disagree](../sources/open-questions.md#s7): Devi Abode schedule, visitor sign and volunteer schedule 12:40, programs flyer 2:40 | Afternoon Abhishekam |
+| 1:20 PM | Temple closes |
+| 4:20 PM | Temple reopens |
+| 7:40 PM | Evening Abhishekam, then SOI offering and Shayana Arathi |
+| 8:20 PM | Temple closes |
 
 ## Weekends
 
@@ -47,4 +56,4 @@ Meal tickets: buy at the Welcome Center, for the same day only.
 - **Monday 8:00 PM:** team meeting to learn your volunteer team for the week and meet coordinators.
 - **Volunteering (karma sadhana):** follows your team's schedule.
 
-Sources: [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg), [ashram schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg), [meal timings](../sources/photos/2026-12-13-meal-timings-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) and [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026).
+Sources: [Devi Abode schedule](../sources/devi-abode-schedule-2026-12-23.md), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg), [ashram schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg), [meal timings](../sources/photos/2026-12-13-meal-timings-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) and [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026).

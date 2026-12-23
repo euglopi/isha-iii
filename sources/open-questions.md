@@ -11,9 +11,9 @@ Where handouts, signs or Isha teams disagree, every version is listed here with 
 | <a id="s3"></a>S3 | Yoga Namaskar | 12:10–12:35 PM: visitor schedule. 4:00–5:00 PM: ashram schedule. May be two sessions | Daily schedule |
 | <a id="s4"></a>S4 | Early-afternoon session | Isha Kriya 1:30–2:30 PM: ashram schedule. Yoga & Meditation for Mental Wellbeing 2:15–3:00 PM: visitor schedule. Break 2:00–2:45 PM: volunteer schedule | Daily schedule |
 | <a id="s5"></a>S5 | Living Isha tour start | 3:15 PM: visitor schedule, [check-in screen](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) (Dec 2026). 2:45 PM: ashram schedule | Daily schedule |
-| <a id="s6"></a>S6 | Evening Abode for residents | 8:30–10 PM: ashram schedule. Abode closes at 8 PM for water offerings, then Arati and closing at 10 PM: volunteer schedule | Campus and programs |
-| <a id="s7"></a>S7 | Midday Devi Abhishekam | 12:40 PM: volunteer schedule, visitor schedule. 2:40 PM: [programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg) | Daily schedule, Campus and programs |
-| <a id="s10"></a>S10 | Linga Bhairavi opening | 6:30 AM: volunteer schedule. 8:30 AM: visitor schedule, programs flyer. Likely volunteers vs public | Campus and programs |
+| <a id="s6"></a>S6 | Evening Abode for residents | 8:30–10 PM: ashram schedule. Abode closes at 8 PM for water offerings, then Arati and closing at 10 PM: volunteer schedule | Campus and programs, Daily schedule |
+| <a id="s7"></a>S7 | Midday Devi Abhishekam | 12:40 PM: [Devi Abode schedule](devi-abode-schedule-2026-12-23.md), volunteer schedule, visitor schedule. 2:40 PM: [programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg) | Daily schedule, Campus and programs |
+| <a id="s10"></a>S10 | Linga Bhairavi opening | 6:30 AM: [Devi Abode schedule](devi-abode-schedule-2026-12-23.md), volunteer schedule. 8:30 AM: visitor schedule, programs flyer | Campus and programs, Daily schedule |
 
 ## Rides
 
