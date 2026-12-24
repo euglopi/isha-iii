@@ -4,32 +4,32 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 
 ## Every day
 
-| Time | What | Where |
-| --- | --- | --- |
-| 10:00–11:30 AM, Mon–Fri | Brunch | Biksha 1 (residents, guests); Biksha 2 (program participants) |
-| 11:00–11:45 AM | Aumkar Meditation, ages 7+ | Lower Abode Classroom 1 or 2 |
-| 12:10–12:35 PM | Yoga Namaskar, ages 7+ | Lower Abode Classroom 1 or 2 |
-| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Lower Abode Classroom 1 or 2 |
-| 2:00–2:45 PM | Break, snack, Shoonya (volunteers) |  |
-| 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Lower Abode Classroom 1 or 2 |
-| 4:00–5:00 PM | Games or walk (games end by 5) |  |
-| 5:00–6:00 PM | Shower and practices (volunteers) |  |
-| 7:00–8:00 PM | Dinner | Biksha hall |
-| 10:00 PM | Bedtime |  |
+| Time | What | For | Where |
+| --- | --- | --- | --- |
+| 10:00–11:30 AM, Mon–Fri | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
+| 11:00–11:45 AM | Aumkar Meditation, ages 7+ | Everyone | Lower Abode Classroom 1 or 2 |
+| 12:10–12:35 PM | Yoga Namaskar, ages 7+ | Everyone | Lower Abode Classroom 1 or 2 |
+| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Residents, volunteers | Lower Abode Classroom 1 or 2 |
+| 2:00–2:45 PM | Break, snack, Shoonya | Volunteers |  |
+| 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Everyone | Lower Abode Classroom 1 or 2 |
+| 4:00–5:00 PM | Games or walk (games end by 5) | Residents, volunteers |  |
+| 5:00–6:00 PM | Shower and practices | Volunteers |  |
+| 7:00–8:00 PM | Dinner | Everyone | Biksha hall |
+| 10:00 PM | Bedtime | Residents, volunteers |  |
 
 Meal tickets: buy at the Welcome Center, for the same day only.
 
 ## Adiyogi Abode
 
-| Time | What |
-| --- | --- |
-| 5:30 AM | Guru Pooja |
-| 5:40–6:00 AM | Chant (Aum Namah Shivaya) |
-| 6:00–8:30 AM | Practices (sadhana), on the bricks or in a classroom |
-| 11:50 AM–12:00 PM | Guru Pooja |
-| 6:00–7:00 PM, Fri–Sun | Aarti |
-| 6:20–6:40 PM | Guru Pooja, Arati, Presence |
-| 10:00 PM | Arati and closing |
+| Time | What | For |
+| --- | --- | --- |
+| 5:30 AM | Guru Pooja | Residents, volunteers |
+| 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
+| 6:00–8:30 AM | Practices (sadhana), on the bricks or in a classroom | Residents, volunteers |
+| 11:50 AM–12:00 PM | Guru Pooja | Everyone |
+| 6:00–7:00 PM, Fri–Sun | Aarti | Everyone |
+| 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
+| 10:00 PM | Arati and closing | Residents, volunteers |
 
 ## Linga Bhairavi (Devi) Abode
 
@@ -47,13 +47,13 @@ Devi offerings are available for purchase at the Abode reception
 
 ## Weekends
 
-| Time | What | Where |
-| --- | --- | --- |
-| 9:45–10:45 AM, Saturday | Shambhavi practice corrections (completion of Shambhavi Mahamudra Kriya required) | Lower Abode Classroom 1 or 2 |
-| 10:00 AM–3:00 PM, Sat–Sun | Brunch | Biksha 1 (residents, guests); Biksha 2 (program participants) |
-| 1:00–2:00 PM, Sat–Sun | Guided hike | Starts at the Welcome Center |
-| 3:15–4:15 PM, Sat–Sun | Living Isha presentation and tour | Lower Abode Classroom 1 or 2 |
-| Some Sundays | Bonfire, announced in the campus group |  |
+| Time | What | For | Where |
+| --- | --- | --- | --- |
+| 9:45–10:45 AM, Saturday | Shambhavi practice corrections (completion of Shambhavi Mahamudra Kriya required) | Everyone | Lower Abode Classroom 1 or 2 |
+| 10:00 AM–3:00 PM, Sat–Sun | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
+| 1:00–2:00 PM, Sat–Sun | Guided hike | Everyone | Starts at the Welcome Center |
+| 3:15–4:15 PM, Sat–Sun | Living Isha presentation and tour | Everyone | Lower Abode Classroom 1 or 2 |
+| Some Sundays | Bonfire, announced in the campus group | Residents, volunteers |  |
 
 ## For volunteers and residents
 
