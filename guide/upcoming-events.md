@@ -5,6 +5,7 @@ Dated events and programs at Isha Institute of Inner-sciences (iii). Each one is
 | When | What | Where | Register or learn more |
 | --- | --- | --- | --- |
 | Until Jan 9, 2027 | Margazhi Sadhana (spiritual practice; 21, 14, 7, 5 or 3-day options) | iii | [isha.us/programs](https://isha.us/programs) |
+| Dec 25, 2026, 8:15 PM (about 2 hours; be seated a few minutes early) | Darshan with Sadhguru on Christmas, streamed from Isha Yoga Center, India. Open to all ages 8 and up; children must be able to sit quietly throughout and be with an adult | Mahima |  |
 | Dec 31, 2026, 6:50 AM (6:20 PM India time) | New Year's Eve with Sadhguru | Online, Sadhguru's Facebook and YouTube |  |
 | Jan 6, 2027, 4:30 PM | Linga Bhairavi Margazhi Vishesham (Margazhi Amavasya), first time at iii | Linga Bhairavi (Devi) Abode | [isha.us/devi-mv](https://isha.us/devi-mv) |
 | Jan 21, 2027 | Purnima Pooja | Linga Bhairavi (Devi) Abode | [isha.us/Jan21](https://isha.us/Jan21) |
@@ -32,4 +33,4 @@ Register at [ishausa.org/iii-volunteering](http://ishausa.org/iii-volunteering);
 | Feb 24 – Mar 1, 2027 | Bhava Spandana, men |
 | Mar 16–21, 2027 | Shoonya, women |
 
-Sources: [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), campus slides ([Margazhi Vishesham](../sources/photos/2026-12-24-slide-margazhi-vishesham.jpg), [Thaipusam](../sources/photos/2026-12-24-slide-thaipusam.jpg), [advanced programs](../sources/photos/2026-12-24-slide-advanced-programs.jpg), [volunteering](../sources/photos/2026-12-24-slide-volunteering-programs.jpg), [massage training](../sources/photos/2026-12-24-slide-massage-therapist-training.jpg)) and Sadhguru's New Year's Eve announcement (Dec 2026).
+Sources: [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), campus slides ([Margazhi Vishesham](../sources/photos/2026-12-24-slide-margazhi-vishesham.jpg), [Thaipusam](../sources/photos/2026-12-24-slide-thaipusam.jpg), [advanced programs](../sources/photos/2026-12-24-slide-advanced-programs.jpg), [volunteering](../sources/photos/2026-12-24-slide-volunteering-programs.jpg), [massage training](../sources/photos/2026-12-24-slide-massage-therapist-training.jpg)) Sadhguru's New Year's Eve announcement and the Christmas Darshan announcement (Dec 2026).
