@@ -6,7 +6,7 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 
 | Time | What | Where |
 | --- | --- | --- |
-| The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 10:00–11:00 AM, Mon–Fri<br><br>The [meal timings sign](../sources/photos/2026-12-13-meal-timings-sign.jpg), [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) say 10:00–11:30 AM, Mon–Fri | Brunch | Biksha hall |
+| 10:00–11:30 AM, Mon–Fri | Brunch | Biksha 1 (residents, guests); Biksha 2 (program participants) |
 | The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 11:00–11:45 AM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 12:15–1:00 PM | Aumkar Meditation, ages 7+ | Classroom 2, Lower Abode |
 | 11:00 AM–3:00 PM | Free yoga and meditation sessions |  |
 | The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) says 12:10–12:35 PM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 4:00–5:00 PM | Yoga Namaskar, ages 7+ | Classroom 2, Lower Abode |
@@ -51,7 +51,7 @@ Devi offerings are available for purchase at the Abode reception
 | Time | What | Where |
 | --- | --- | --- |
 | 9:45–10:45 AM, Saturday | Shambhavi Mahamudra Kriya practice corrections (Shambhavi initiation required) |  |
-| 10:00 AM–3:00 PM, Sat–Sun | Brunch | Biksha hall |
+| 10:00 AM–3:00 PM, Sat–Sun | Brunch | Biksha 1 (residents, guests); Biksha 2 (program participants) |
 | 1:00–2:00 PM, Sat–Sun | Guided hike | Starts at the Welcome Center |
 | The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says 2:45 PM, Sat–Sun<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg) and [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) (Dec 2026) say 3:15–4:15 PM, Sat–Sun | Living Isha housing tour | Classroom 2, Lower Abode |
 | Some Sundays | Bonfire, announced in the campus group |  |

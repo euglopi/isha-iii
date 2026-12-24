@@ -6,7 +6,6 @@ Where handouts, signs or Isha teams disagree, every version is listed here with 
 
 | # | Topic | What each source says | Pages |
 | --- | --- | --- | --- |
-| <a id="s1"></a>S1 | Weekday brunch end | 11:30 AM: [meal timings sign](photos/2026-12-13-meal-timings-sign.jpg), [visitor schedule](photos/2026-12-13-visitor-daily-schedule-sign.jpg), [volunteer schedule](photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg). 11:00 AM: [ashram schedule](photos/2026-12-13-ashram-daily-schedule-closeup.jpg) | Daily schedule |
 | <a id="s2"></a>S2 | Aumkar Meditation | 11:00–11:45 AM, classroom 2: visitor schedule. 12:15–1:00 PM: ashram schedule. May be two sessions | Daily schedule |
 | <a id="s3"></a>S3 | Yoga Namaskar | 12:10–12:35 PM: visitor schedule. 4:00–5:00 PM: ashram schedule. May be two sessions | Daily schedule |
 | <a id="s4"></a>S4 | Early-afternoon session | Isha Kriya 1:30–2:30 PM: ashram schedule. Yoga & Meditation for Mental Wellbeing 2:15–3:00 PM: visitor schedule. Break 2:00–2:45 PM: volunteer schedule | Daily schedule |
