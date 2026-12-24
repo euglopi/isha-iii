@@ -1,6 +1,6 @@
 # Daily schedule
 
-All times Central. Opening hours of the campus, Abodes and shop are on [Campus and programs](campus-and-programs.md#opening-hours).
+All times Central. Opening hours of the campus and shop are on [Campus and programs](campus-and-programs.md#opening-hours).
 
 ## Every day
 
@@ -27,12 +27,16 @@ Meal tickets: buy at the Welcome Center, for the same day only
 
 | Time | What | For |
 | --- | --- | --- |
+| 5:00 AM | Opens | Residents, volunteers |
 | 5:30 AM | Guru Pooja | Residents, volunteers |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
 | 6:00–8:30 AM | Practices (sadhana), on the bricks or in a classroom | Residents, volunteers |
+| 8:30 AM | Opens | Everyone |
 | 11:50 AM–12:00 PM | Guru Pooja | Everyone |
 | 6:00–7:00 PM, Fri–Sun | Aarti | Everyone |
 | 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
+| 8:00 PM | Closes for water offerings<br><br>Only the [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) lists the water offerings | Everyone |
+| 8:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Reopens | Residents, volunteers |
 | 10:00 PM | Arati and closing | Residents, volunteers |
 
 ### Linga Bhairavi (Devi) Abode
