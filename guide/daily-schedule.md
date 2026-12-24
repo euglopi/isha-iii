@@ -37,9 +37,8 @@ Devi offerings are available for purchase at the Abode reception
 
 | Time | What | For |
 | --- | --- | --- |
-| 6:30 AM | Temple opens | Residents, volunteers |
-| 7:40 AM | Morning Abhishekam | Residents, volunteers |
-| 8:30 AM | Temple opens | Everyone |
+| 6:30 AM<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) say 8:30 AM | Temple opens | Everyone |
+| 7:40 AM | Morning Abhishekam | Everyone |
 | 12:40 PM<br><br>The [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) says 2:40 PM | Afternoon Abhishekam | Everyone |
 | 1:20 PM | Temple closes | Everyone |
 | 4:20 PM | Temple reopens | Everyone |
