@@ -10,7 +10,7 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 | 11:00–11:45 AM | Aumkar Meditation, ages 7+ | Lower Abode Classroom 1 or 2 |
 | 11:00 AM–3:00 PM | Free yoga and meditation sessions |  |
 | 12:10–12:35 PM | Yoga Namaskar, ages 7+ | Lower Abode Classroom 1 or 2 |
-| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Lower Abode Classroom |
+| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Lower Abode Classroom 1 or 2 |
 | 2:00–2:45 PM | Break, snack, Shoonya (volunteers) |  |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing, ages 7+ | Lower Abode Classroom 1 or 2 |
 | 4:00–5:00 PM | Games or walk (games end by 5) |  |
