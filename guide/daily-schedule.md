@@ -14,7 +14,7 @@ All times Central. Where handouts and signs disagree, both times are shown with 
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing | Everyone | Lower Abode Classroom 1 or 2? |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers |  |
 | 5:00–6:00 PM | Shower and practices | Volunteers |  |
-| 7:00–8:00 PM | Dinner | Everyone | Biksha hall |
+| 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
 | 10:00 PM | Bedtime | Residents, volunteers |  |
 
 Aumkar Meditation, Yoga Namaskar and Yoga & Meditation for Mental Wellbeing are for ages 7+.
