@@ -1,6 +1,6 @@
 # Daily schedule
 
-All times Central. Where handouts and signs disagree, both times are shown with what each one says; confirm at the Welcome Center. Opening hours of the campus, Abodes and shop are on [Campus and programs](campus-and-programs.md#opening-hours).
+All times Central. Opening hours of the campus, Abodes and shop are on [Campus and programs](campus-and-programs.md#opening-hours).
 
 ## Every day
 

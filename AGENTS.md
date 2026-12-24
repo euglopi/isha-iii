@@ -16,4 +16,5 @@ Knowledge base for people visiting, volunteering at or planning to live at Isha 
 5. Keep the date on prices and anything an Isha team stated in email ("quoted Aug 2026").
 6. Money in whole dollars ($2,000); times in Central time with AM/PM.
 7. New handout or sign: crop out any personal details, save it in `sources/photos/` as `YYYY-MM-DD-what-it-is.jpg`, and add it to `sources/README.md`.
-8. Commit and push every change in the same session.
+8. After every change, reread every page it touches, and pages that link to it, top to bottom (intro, headings, notes, tables, the Sources line) and fix or remove anything the change made untrue, redundant or out of date, in the same commit.
+9. Commit and push every change in the same session.
