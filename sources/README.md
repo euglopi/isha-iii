@@ -36,9 +36,9 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 **Programs flyer, December – March**
 [![Programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)
 
-**Neem and turmeric building, behind Adiyogi Abode** (Dec 24, 2026)
-[![Door](photos/2026-12-24-neem-turmeric-building-door.jpg)](photos/2026-12-24-neem-turmeric-building-door.jpg)
-[![Behind Adiyogi Abode](photos/2026-12-24-neem-turmeric-building-behind-adiyogi.jpg)](photos/2026-12-24-neem-turmeric-building-behind-adiyogi.jpg)
+**Cedar, behind Adiyogi Abode: neem and turmeric balls** (Dec 24, 2026)
+[![Door](photos/2026-12-24-cedar-door.jpg)](photos/2026-12-24-cedar-door.jpg)
+[![Behind Adiyogi Abode](photos/2026-12-24-cedar-behind-adiyogi.jpg)](photos/2026-12-24-cedar-behind-adiyogi.jpg)
 
 **Welcome Center check-in screen**
 [![Check-in screen](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)](photos/2026-12-13-welcome-kiosk-checkin-screen.jpg)
