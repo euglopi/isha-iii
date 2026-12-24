@@ -33,6 +33,9 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 [![Campus map](photos/2026-12-13-campus-map-sign.jpg)](photos/2026-12-13-campus-map-sign.jpg)
 [![Campus map close-up](photos/2026-12-13-campus-map-closeup.jpg)](photos/2026-12-13-campus-map-closeup.jpg)
 
+**Campus map card with building names and visitor Wi-Fi** (Dec 24, 2026)
+[![Campus map card](photos/2026-12-24-campus-map-card.jpg)](photos/2026-12-24-campus-map-card.jpg)
+
 **Programs flyer, December – March**
 [![Programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)
 

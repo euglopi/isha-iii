@@ -23,23 +23,30 @@
 
 ![Campus map](../sources/photos/2026-12-13-campus-map-closeup.jpg)
 
+![Campus map card with building names](../sources/photos/2026-12-24-campus-map-card.jpg)
+
+Visitor Wi-Fi: network "Visitors", password "visitors"
+
 | # | Place | Type |
 | --- | --- | --- |
 | 1 | Welcome Center & Gift Shop | Meeting point |
 | 2 | Lodge Pavilion & Courtyard | Meeting point |
 | 3 | Biksha 1 | Dining hall |
+| — | Kitchen | Next to Biksha 1 |
 | 4 | Biksha 2 | Dining hall |
 | 5 | Rejuvenation Cabins | Accommodation |
 | 6 | Rejuvenation Suites | Accommodation |
 | 7 | Laurel (A, B, C) | Accommodation |
 | 8 | Lodges (Hickory-A, Maple-B, Magnolia-C, Poplar-D) | Accommodation |
-| 9 | Apartments (Sampige-A, Mahilam-B) | Accommodation |
+| 9 | Apartments (Sampige-A, Mahilam-B, Samanthi-C) | Accommodation |
 | 10 | Mahima | Program hall |
 | 11 | Malli | Program hall |
 | 12 | Parijata | Program hall |
 | 13 | Abode Classroom | Program hall |
 | 14 | Cedar Hall | Program hall: yoga room; neem and turmeric balls, with water |
 | 15 | Rejuvenation Center | Program hall |
+| — | Kaivalya | Between Magnolia and Maple |
+| — | Oak, Aspen, Pine, Spruce | Small buildings just behind Adiyogi Abode |
 | — | Waterfall Trail | Trailhead |
 | P1–P4 | Drop-off & handicap, Visitor, Event, Event overflow parking | Parking |
 
@@ -58,4 +65,4 @@ Dates change, so check the current calendars:
 
 **Consecrated spaces:** [Adiyogi: The Abode of Yoga](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info), [Linga Bhairavi](https://isha.sadhguru.org/linga-bhairavi/us/en), [Mahima](https://isha.sadhguru.org/en/center/consecrated-spaces/mahima-hall).
 
-Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [Cedar Hall](../sources/photos/2026-12-24-cedar-door.jpg) ([sign](../sources/photos/2026-12-24-cedar-entrance-sign.jpg), [yoga room](../sources/photos/2026-12-24-cedar-hall-yoga-room.jpg)) (Dec 2026).
+Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [campus map card](../sources/photos/2026-12-24-campus-map-card.jpg), [Cedar Hall](../sources/photos/2026-12-24-cedar-door.jpg) ([sign](../sources/photos/2026-12-24-cedar-entrance-sign.jpg), [yoga room](../sources/photos/2026-12-24-cedar-hall-yoga-room.jpg)) (Dec 2026).
