@@ -14,7 +14,7 @@
 | Campus for visitors | 8:30 AM – 8:00 PM daily; check in at the Welcome Center |
 | Adiyogi: The Abode of Yoga | 8:30 AM – 8:00 PM daily, year-round. Residents and volunteers from 5:00 AM, and again in the evening until 10:00 PM<br><br>The [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) says it reopens for them at 8:30 PM<br><br>The [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) says it closes at 8:00 PM for water offerings |
 | Linga Bhairavi (Devi) Abode | 6:30 AM – 1:20 PM and 4:20 – 8:20 PM; [full schedule](daily-schedule.md#linga-bhairavi-devi-abode)<br><br>The [visitor sign](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg) and [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg) say it opens at 8:30 AM |
-| Neem and turmeric balls, with water | Always open; Cedar (14 on the map), the yellow building just behind Adiyogi Abode ([photo](../sources/photos/2026-12-24-cedar-behind-adiyogi.jpg)) |
+| Neem and turmeric balls, with water | Always open; Cedar Hall (14 on the map), the yellow building just behind Adiyogi Abode ([photo](../sources/photos/2026-12-24-cedar-behind-adiyogi.jpg)) |
 | Mahima | May be closed during programs |
 | Sadhana hall | For sadhana before 5:00 AM |
 | Isha Life shop | Sunday–Friday 9:00 AM – 4:00 PM; Saturday 9:00 AM – 5:00 PM |
@@ -38,7 +38,7 @@
 | 11 | Malli | Program hall |
 | 12 | Parijata | Program hall |
 | 13 | Abode Classroom | Program hall |
-| 14 | Cedar | Program hall; neem and turmeric balls, with water |
+| 14 | Cedar Hall | Program hall: yoga room; neem and turmeric balls, with water |
 | 15 | Rejuvenation Center | Program hall |
 | — | Waterfall Trail | Trailhead |
 | P1–P4 | Drop-off & handicap, Visitor, Event, Event overflow parking | Parking |
@@ -58,4 +58,4 @@ Dates change, so check the current calendars:
 
 **Consecrated spaces:** [Adiyogi: The Abode of Yoga](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info), [Linga Bhairavi](https://isha.sadhguru.org/linga-bhairavi/us/en), [Mahima](https://isha.sadhguru.org/en/center/consecrated-spaces/mahima-hall).
 
-Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [Cedar](../sources/photos/2026-12-24-cedar-door.jpg) (Dec 2026).
+Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [Cedar Hall](../sources/photos/2026-12-24-cedar-door.jpg) ([sign](../sources/photos/2026-12-24-cedar-entrance-sign.jpg), [yoga room](../sources/photos/2026-12-24-cedar-hall-yoga-room.jpg)) (Dec 2026).
