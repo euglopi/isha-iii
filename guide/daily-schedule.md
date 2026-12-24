@@ -17,9 +17,9 @@ All times Central. Opening hours of the campus, Abodes and shop are on [Campus a
 | 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
 | 10:00 PM | Bedtime | Residents, volunteers |  |
 
-Aumkar Meditation, Yoga Namaskar and Yoga & Meditation for Mental Wellbeing are for ages 7+.
+Aumkar Meditation, Yoga Namaskar and Yoga & Meditation for Mental Wellbeing are for ages 7+
 
-Meal tickets: buy at the Welcome Center, for the same day only.
+Meal tickets: buy at the Welcome Center, for the same day only
 
 ## Adiyogi Abode
 
@@ -59,10 +59,10 @@ Devi offerings are available for purchase at the Abode reception
 
 ## For volunteers and residents
 
-- **Mandatory orientation:** sign up at the Welcome Center as soon as you arrive; attend within your first two weeks.
-- **Living Isha webinars** (online): 2nd Thursday of the month, 8:00 PM, and 4th Sunday, 7:00 PM.
-- **Video orientation (volunteers):** two parts, required; part two is Sunday 8:00 PM.
-- **Monday 8:00 PM:** team meeting to learn your volunteer team for the week and meet coordinators.
-- **Volunteering (karma sadhana):** follows your team's schedule.
+- **Mandatory orientation:** sign up at the Welcome Center as soon as you arrive; attend within your first two weeks
+- **Living Isha webinars** (online): 2nd Thursday of the month, 8:00 PM, and 4th Sunday, 7:00 PM
+- **Video orientation (volunteers):** two parts, required; part two is Sunday 8:00 PM
+- **Monday 8:00 PM:** team meeting to learn your volunteer team for the week and meet coordinators
+- **Volunteering (karma sadhana):** follows your team's schedule
 
 Sources: [free yoga and meditation sessions sign](../sources/photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg), [Devi Abode schedule](../sources/devi-abode-schedule-2026-12-23.md), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg), [ashram schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg), [meal timings](../sources/photos/2026-12-13-meal-timings-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) and [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026).
