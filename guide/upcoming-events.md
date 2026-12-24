@@ -1,10 +1,10 @@
 # Upcoming events
 
-Dated events and programs (sadhana means spiritual practice) at Isha Institute of Inner-sciences (iii). Each one is removed after it ends. All times Central. For the full, current list see [isha.us/programs](https://isha.us/programs)
+Dated events and programs at Isha Institute of Inner-sciences (iii). Each one is removed after it ends. All times Central. For the full, current list see [isha.us/programs](https://isha.us/programs)
 
 | When | What | Where | Register or learn more |
 | --- | --- | --- | --- |
-| Until Jan 9, 2027 | Margazhi Sadhana (21, 14, 7, 5 or 3-day options) | iii | [isha.us/programs](https://isha.us/programs) |
+| Until Jan 9, 2027 | Margazhi Sadhana (spiritual practice; 21, 14, 7, 5 or 3-day options) | iii | [isha.us/programs](https://isha.us/programs) |
 | Dec 31, 2026, 6:50 AM (6:20 PM India time) | New Year's Eve with Sadhguru | Online, Sadhguru's Facebook and YouTube |  |
 | Jan 6, 2027, 4:30 PM | Linga Bhairavi Margazhi Vishesham (Margazhi Amavasya), first time at iii | Linga Bhairavi (Devi) Abode | [isha.us/devi-mv](https://isha.us/devi-mv) |
 | Jan 21, 2027 | Purnima Pooja | Linga Bhairavi (Devi) Abode | [isha.us/Jan21](https://isha.us/Jan21) |
