@@ -4,6 +4,8 @@ All times Central. Opening hours of the campus, Abodes and shop are on [Campus a
 
 ## Every day
 
+### Campus
+
 | Time | What | For | Where |
 | --- | --- | --- | --- |
 | 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
@@ -21,7 +23,7 @@ Aumkar Meditation, Yoga Namaskar and Yoga & Meditation for Mental Wellbeing are 
 
 Meal tickets: buy at the Welcome Center, for the same day only
 
-## Adiyogi Abode
+### Adiyogi Abode
 
 | Time | What | For |
 | --- | --- | --- |
@@ -33,7 +35,7 @@ Meal tickets: buy at the Welcome Center, for the same day only
 | 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
 | 10:00 PM | Arati and closing | Residents, volunteers |
 
-## Linga Bhairavi (Devi) Abode
+### Linga Bhairavi (Devi) Abode
 
 Devi offerings are available for purchase at the Abode reception
 
