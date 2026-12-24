@@ -14,6 +14,9 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 [![About Isha Institute of Inner-sciences](photos/2026-12-13-about-iii-packet-page.jpg)](photos/2026-12-13-about-iii-packet-page.jpg)
 [![Ashram Daily Schedule close-up](photos/2026-12-13-ashram-daily-schedule-closeup.jpg)](photos/2026-12-13-ashram-daily-schedule-closeup.jpg)
 
+**Free Yoga & Meditation Sessions** (sign, Dec 24, 2026)
+[![Free yoga and meditation sessions](photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg)](photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg)
+
 **Devi Abode schedule** (shared Dec 23, 2026): [text](devi-abode-schedule-2026-12-23.md)
 
 **Meal Timings** (sign)
