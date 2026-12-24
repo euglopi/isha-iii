@@ -1,6 +1,6 @@
 # Sources
 
-The guide pages are built from these handouts, signs and notices at Isha Institute of Inner-sciences (iii), photographed in December 2026. Click any photo to open it full size. Where these disagree, see [Open questions](open-questions.md).
+The guide pages are built from these handouts, signs and notices at Isha Institute of Inner-sciences (iii), photographed in December 2026. Click any photo to open it full size. See also [Open questions](open-questions.md).
 
 ## Daily schedules
 

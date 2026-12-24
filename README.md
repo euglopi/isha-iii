@@ -7,4 +7,4 @@ A knowledge base for anyone staying at, volunteering at or planning to live at I
 - [Campus and programs](guide/campus-and-programs.md)
 - [Contacts and links](guide/contacts-and-links.md)
 - [Rules and customs](guide/rules-and-customs.md)
-- [Sources](sources/README.md) and [open questions](sources/open-questions.md), where sources disagree
+- [Sources](sources/README.md) and [open questions](sources/open-questions.md)
