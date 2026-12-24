@@ -12,8 +12,8 @@ Dated events and programs at Isha Institute of Inner-sciences (iii). Each one is
 | Jan 23–24, 2027 | Surya Kriya | iii | [isha.us/programs](https://isha.us/programs) |
 | Jan 23 – Feb 23, 2027 | Massage therapists: training in Ayurvedic therapies (26 continuing education credits; employment opportunities at iii afterward) | Isha Yoga Center, Coimbatore, India | [isha.us/massage-therapy-training](https://isha.us/massage-therapy-training), rejuvenation-training@ishausa.org |
 | Jan 29–31, 2027 | Guru Pooja | iii | [isha.us/programs](https://isha.us/programs) |
-| Feb 5–7, 2027 | Yogasanas | iii | [isha.us/programs](https://isha.us/programs) |
-| Feb 18–21, 2027 | Shoonya, men (4 days) | iii | [ishausa.org](https://ishausa.org) |
+| Feb 5–7, 2027 | Yogasanas | iii | [Register](https://online.innerengineering.com/en/program-details/yogasanas-iiiprogram-10771-mcminnville-tennessee-us-feb-5-2027); [about the practice](campus-and-programs.md#programs-and-offerings) |
+| Feb 18–21, 2027 | Shoonya, men (4 days) | iii | [Register](https://online.innerengineering.com/en/program-details/shoonya-meditation-program-for-men-iiiprogram-10773-mcminnville-tennessee-us-feb-18-2027); [about the practice](campus-and-programs.md#programs-and-offerings) |
 | Feb 25–28, 2027 | Bhava Spandana, men (4 days) | iii | [ishausa.org](https://ishausa.org) |
 | Mar 6, 2027 | Mahashivratri | iii | [isha.us/programs](https://isha.us/programs) |
 | Mar 17–20, 2027 | Shoonya, women (4 days) | iii | [ishausa.org](https://ishausa.org) |

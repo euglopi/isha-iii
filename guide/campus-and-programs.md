@@ -63,6 +63,10 @@ Dated events are on [Upcoming events](upcoming-events.md). Dates change, so chec
 
 **Bhuta Shuddhi:** a process of cleansing the 5 elements in the body (earth, water, fire, air, space); no yoga experience needed, 10-minute daily practice. [isha.us/BhutaShuddhiProgram](https://isha.us/BhutaShuddhiProgram)
 
+**Yogasanas:** a set of 36 postures, taught as subtle processes for directing your energy, not as exercise. Beginner level, ages 14+. Benefits Isha lists: relief of chronic health conditions, a more stable body, mind and energy system, and slower aging. [About Yogasanas](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/hatha-yoga/yoga-asanas)
+
+**Shoonya:** an advanced 4-day residential program, ages 18+, for those who have completed Inner Engineering with Shambhavi Mahamudra Kriya. It combines Shakti Chalana Kriya (purifying practices that improve the flow of vital energy) with Shoonya Meditation (effortless, conscious non-doing). Benefits Isha lists: release of physical, mental and emotional blocks and a deep sense of inner wellbeing. [About Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation)
+
 ## Abode offerings and processes
 
 Daily times are on the [Daily schedule](daily-schedule.md). Ask at the Abode reception to learn more.
