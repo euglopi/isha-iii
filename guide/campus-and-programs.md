@@ -14,7 +14,7 @@
 | Campus for visitors | 8:30 AM – 8:00 PM daily; check in at the Welcome Center |
 | Neem and turmeric balls, with water | Always open; Cedar Hall (14 on the map), the yellow building just behind Adiyogi Abode ([photo](../sources/photos/2026-12-24-cedar-behind-adiyogi.jpg)) |
 | Mahima | May be closed during programs |
-| Sadhana hall | For sadhana before 5:00 AM |
+| Sadhana hall | For sadhana (spiritual practice) before 5:00 AM |
 | Isha Life shop | Sunday–Friday 9:00 AM – 4:00 PM; Saturday 9:00 AM – 5:00 PM |
 
 Adiyogi Abode and Linga Bhairavi (Devi) Abode hours are on the [Daily schedule](daily-schedule.md#every-day)

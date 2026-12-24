@@ -1,6 +1,6 @@
 # Upcoming events
 
-Dated events and programs at Isha Institute of Inner-sciences (iii). Each one is removed after it ends. All times Central. For the full, current list see [isha.us/programs](https://isha.us/programs)
+Dated events and programs (sadhana means spiritual practice) at Isha Institute of Inner-sciences (iii). Each one is removed after it ends. All times Central. For the full, current list see [isha.us/programs](https://isha.us/programs)
 
 | When | What | Where | Register or learn more |
 | --- | --- | --- | --- |

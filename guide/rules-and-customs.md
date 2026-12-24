@@ -18,7 +18,7 @@ Rules from the volunteer guidelines everyone signs on arrival. They can change.
 - Don't disturb anyone's program or visit; respect and hold sacred all Isha spaces.
 
 ## Dress
-- Sadhana clothes only during practice time.
+- Sadhana (spiritual practice) clothes only during practice time.
 - No tight or revealing clothing: short shorts, tank tops, leggings with short tops.
 - No stained or torn clothes, or clothes with holes.
 
