@@ -6,7 +6,7 @@ Knowledge base for people visiting, volunteering at or planning to live at Isha 
 - Anyone's personal details: names of residents or their family, addresses, unit numbers, payments, application status, signatures, private emails.
 - Anything given only to residents (Short-Term Kshetragna, Living Isha, long-term volunteers) on arrival: resident forms and links, door and gate codes, WhatsApp groups, staff phone numbers and emails, and anything Isha teams said in private email or agreements. That goes in the private repo.
 - Use public signs, handouts, the check-in screen, the volunteer guidelines and Isha's websites, plus team contacts and links useful to visitors, volunteers and applicants. Anything Isha itself publishes is public, including people's names and numbers on it (e.g. its drivers list). Apartment and unit care, resident forms and staff contacts belong in the private repo.
-- No dated program lists; link to Isha's program calendars instead. Events, programs and the Abodes' hours go on the Daily schedule; opening hours of other places (campus, shop) go on Campus and programs.
+- Ongoing information and dated events never mix: anything with a specific date goes only on `guide/upcoming-events.md`, sorted by date, and is deleted once it ends (check the page for past dates on every visit); ongoing offerings go on Campus and programs. The guide covers the Tennessee campus only; leave out other centers' programs. Events, programs and the Abodes' hours go on the Daily schedule; opening hours of other places (campus, shop) go on Campus and programs.
 
 ## Writing rules
 1. Plain words for a first-time visitor; spell out terms (write "knowledge base", "Short-Term Kshetragna (STK)" on first use).

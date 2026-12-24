@@ -52,7 +52,7 @@ Visitor Wi-Fi: network "Visitors", password "visitors"
 
 ## Programs and offerings
 
-Dates change, so check the current calendars:
+Dated events are on [Upcoming events](upcoming-events.md). Dates change, so check the current calendars:
 
 - [Beginner programs](https://www.ishafoundation.org/us/programs/basic/) (Inner Engineering, Bhuta Shuddhi, Angamardana, Surya Kriya, Yogasanas and more)
 - [Advanced programs](https://www.ishafoundation.org/us/programs/advanced/) (Guru Pooja, Shoonya, Bhava Spandana and more)
@@ -61,8 +61,40 @@ Dates change, so check the current calendars:
 - [Free Yoga Day](https://isha.sadhguru.org/us-en/free-yoga-day)
 - Events such as Margazhi Sadhana and Mahashivratri: [isha.us/programs](https://isha.us/programs)
 
-**Linga Bhairavi offerings for well-being:** Devi Abhishekam, Purnima Pooja ([Devi Purnima](https://isha.us/DeviPurnima)), Vijaya Arpanam (for success and prosperity) and Klesha Nashana Kriya (aura cleansing). See [Linga Bhairavi rituals](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals), [processes and offerings](https://lbofferings.sadhguru.org/rituals) or ask at the Abode reception. Daily times are on the [Daily schedule](daily-schedule.md).
+**Bhuta Shuddhi:** a process of cleansing the 5 elements in the body (earth, water, fire, air, space); no yoga experience needed, 10-minute daily practice. [isha.us/BhutaShuddhiProgram](https://isha.us/BhutaShuddhiProgram)
+
+## Abode offerings and processes
+
+Daily times are on the [Daily schedule](daily-schedule.md). Ask at the Abode reception to learn more.
+
+**Adiyogi Abode**
+
+- Special processes for every stage of life, from birth to death: [isha.us/abodeprocess](https://isha.us/abodeprocess)
+- Klesha Nashana Kriya (aura cleansing): periodic cleansing of the energy body. [adiyogi.org](https://adiyogi.org)
+- Vijaya Arpanam (for success and prosperity): an offering of the five elements to the Abode, supporting business and careers; offered from afar on new moon and full moon days. [isha.us/va](https://isha.us/va)
+- Purnima Prasadam: prasadam mailed to you monthly. [isha.us/AYPrasadam](https://isha.us/AYPrasadam)
+- Offerings received at the Abode with a voucher:
+  - Trigun Offering: vibhuti, turmeric and neem leaf offered to the linga
+  - Adiyogi Vastram: a consecrated cloth for your meditation space, the front of your home or your vehicle; when ill, keep it under your pillow. Do not launder it
+  - Adiyogi Sutra: a consecrated thread worn 40–48 days, left wrist for women, right wrist for men. Never trim or cut it; untie the knot or singe it with a match. Then burn it and wear the ash from the pit of the throat to the soft spot below the sternum, or bury it in soft mud under a tree
+
+**Linga Bhairavi (Devi) Abode**
+
+- Devi Abhishekam, daily
+- Purnima Pooja, monthly: [Devi Purnima](https://isha.us/DeviPurnima)
+- Abhaya Sutra: tied on the right wrist for men, the left for women, and worn at least 48 days; generally effective 3 or 4 months. Remove it by untying or burning, never cutting. Then bury it under a plant near water, tie it to a flowering or fruit-bearing tree, or burn it and apply the ash at the pit of the throat and the solar plexus
+- More: [isha.us/devi](https://isha.us/devi), [Linga Bhairavi rituals](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals), [processes and offerings](https://lbofferings.sadhguru.org/rituals)
+
+## Get involved
+
+- Abode volunteering (seva), a day in the Abodes: [Adiyogi Abode Seva](https://isha.us/AYSeva), [Linga Bhairavi Devi Seva](https://isha.us/DeviSeva)
+- Volunteering at iii programs: [ishausa.org/iii-volunteering](http://ishausa.org/iii-volunteering), volunteer@ishausa.org. Current dates are on [Upcoming events](upcoming-events.md#programs-open-for-volunteering)
+- Living Isha: studios at the newly built Samanthi Studios can be booked for lifelong use. [isha.us/living](https://isha.us/living)
+- Isha Meditator Gatherings, in person on weekends near you: [isha.us/MG](https://isha.us/MG)
+- Miracle of Mind: Sadhguru's free meditation app, for Android and iPhone
+- Donate toward consecrated spaces: [isha.us/donate-abode-of-yoga](https://isha.us/donate-abode-of-yoga)
+- Isha Rudraksha, consecrated beads for seekers, are sold at the Isha Life shop
 
 **Consecrated spaces:** [Adiyogi: The Abode of Yoga](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info), [Linga Bhairavi](https://isha.sadhguru.org/linga-bhairavi/us/en), [Mahima](https://isha.sadhguru.org/en/center/consecrated-spaces/mahima-hall).
 
-Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [campus map card](../sources/photos/2026-12-24-campus-map-card.jpg), [Cedar Hall](../sources/photos/2026-12-24-cedar-door.jpg) ([sign](../sources/photos/2026-12-24-cedar-entrance-sign.jpg), [yoga room](../sources/photos/2026-12-24-cedar-hall-yoga-room.jpg)) (Dec 2026).
+Sources: Isha websites, including [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026), [campus map](../sources/photos/2026-12-13-campus-map-sign.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [About iii page](../sources/photos/2026-12-13-about-iii-packet-page.jpg), [campus map card](../sources/photos/2026-12-24-campus-map-card.jpg), [Cedar Hall](../sources/photos/2026-12-24-cedar-door.jpg) ([sign](../sources/photos/2026-12-24-cedar-entrance-sign.jpg), [yoga room](../sources/photos/2026-12-24-cedar-hall-yoga-room.jpg)), [Adiyogi offerings sign](../sources/photos/2026-12-24-adiyogi-offerings-sign.jpg), [Sutra](../sources/photos/2026-12-24-adiyogi-sutra-card.jpg) and [Vastram](../sources/photos/2026-12-24-adiyogi-vastram-card.jpg) cards, [Abhaya Sutra guidelines](../sources/photos/2026-12-24-abhaya-sutra-guidelines.jpg), [Vijaya Arpanam](../sources/photos/2026-12-24-vijaya-arpanam-sign.jpg) and [Purnima Prasadam](../sources/photos/2026-12-24-purnima-prasadam-sign.jpg) signs, [Bhuta Shuddhi poster](../sources/photos/2026-12-24-bhuta-shuddhi-poster.jpg), [Rudraksha banner](../sources/photos/2026-12-24-isha-rudraksha-banner.jpg) and campus slides ([special processes](../sources/photos/2026-12-24-slide-adiyogi-special-processes.jpg), [Klesha Nashana Kriya](../sources/photos/2026-12-24-slide-klesha-nashana-kriya.jpg), [Abode volunteering](../sources/photos/2026-12-24-slide-abode-volunteering.jpg), [Living Isha](../sources/photos/2026-12-24-slide-living-isha-samanthi-studios.jpg), [Meditator Gathering](../sources/photos/2026-12-24-slide-meditator-gathering.jpg), [Miracle of Mind](../sources/photos/2026-12-24-slide-miracle-of-mind-app.jpg), [donations](../sources/photos/2026-12-24-slide-donate-consecrated-spaces.jpg)) (Dec 2026).
