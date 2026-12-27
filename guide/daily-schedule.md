@@ -72,6 +72,7 @@ Devi offerings are available for purchase at the Abode reception
 | 10:00 AM–3:00 PM | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
 | 1:00–2:00 PM | Guided hike | Everyone | Starts at the Welcome Center |
 | 3:15–4:15 PM | Living Isha presentation and tour | Everyone | Lower Abode Classroom |
+| 6:00–7:00 PM, Fri–Sun | Aarti | Everyone | Adiyogi Abode |
 | Some Sundays | Bonfire, announced in the campus group | Residents, volunteers |  |
 
 ## For volunteers and residents
