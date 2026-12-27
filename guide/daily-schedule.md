@@ -32,23 +32,23 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | --- | --- | --- |
 | 5:00 AM | Opens | Residents, volunteers |
 | 5:30 AM | Guru Pooja | Residents, volunteers |
-| 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
+| 5:40–6:00 AM | Chant ([Aum Namah Shivaya](https://isha.sadhguru.org/global/en/blog/article/mystic-chants-aum-namah-shivaya)) | Residents, volunteers |
 | 6:00–8:30 AM | Practices inside Abode or on the bricks | Residents, volunteers |
 | 8:30 AM | Opens | Everyone |
 | 11:50 AM–12:00 PM | Guru Pooja | Everyone |
-| 6:00–7:00 PM, Fri–Sun | Aarti (fire offering) | Everyone |
+| 6:00–7:00 PM, Fri–Sun | [Aarti](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga) (fire offering) | Everyone |
 | 6:20–6:40 PM | Guru Pooja, Aarti, Presence | Everyone |
 | 8:00 PM | Closes | Everyone |
-| 8:00 PM | Water offerings | Residents, volunteers |
+| 8:00 PM | [Water offerings](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga) | Residents, volunteers |
 | 8:30 PM | Reopens | Residents, volunteers |
 | 10:00 PM | Aarti and closing | Residents, volunteers |
 
 **8:30 AM–8:00 PM, silent practices inside Abode (everyone):** only these, on cushions and seating provided, no personal yoga mats
 
-- Nadi Shuddhi
+- [Nadi Shuddhi](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/yoga-videos/peace)
 - Yoga Namaskar
 - Sukha Kriya
-- Samyama
+- [Samyama](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/samyama)
 - Shoonya
 
 [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
@@ -78,7 +78,7 @@ Devi offerings are available for purchase at the Abode reception
 
 | Time | What | For | Where |
 | --- | --- | --- | --- |
-| 9:45–10:45 AM, Saturday | Shambhavi practice corrections (completion of Shambhavi Mahamudra Kriya required) | Everyone | Lower Abode Classroom |
+| 9:45–10:45 AM, Saturday | Shambhavi practice corrections (completion of [Shambhavi Mahamudra Kriya](https://isha.sadhguru.org/en/wisdom/article/what-is-shambhavi-mahamudra) required) | Everyone | Lower Abode Classroom |
 | 10:00 AM–3:00 PM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 1:00–2:00 PM | Guided hike | Everyone | Starts at the Welcome Center |
 | 3:15–4:15 PM | Living Isha presentation and tour | Everyone | Lower Abode Classroom |
