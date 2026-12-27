@@ -68,7 +68,7 @@ Devi offerings are available for purchase at the Abode reception
 
 [Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
 
-[Shayana Arathi](https://www.republicworld.com/entertainment/celebrities/navratri-special-arijit-singh-sings-linga-bhairavi-shayana-arati-for-sounds-of-isha-2026-10-13-138880): chant offered to Linga Bhairavi at end of day, just before temple closes
+Shayana Arathi: chant offered to Linga Bhairavi at end of day, just before temple closes
 
 ## Weekends
 
