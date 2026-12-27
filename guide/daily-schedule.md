@@ -39,7 +39,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 8:30 PM | Reopens | Residents, long-term volunteers (LTV), long-term guests |
 | 10:00 PM | Arati and closing | Residents, volunteers |
 
-**Practices inside the Abode, 8:30 AM–8:00 PM (everyone):** only these, silently, on the cushions and seating provided, no personal yoga mats
+**8:30 AM–8:00 PM, practices inside the Abode (everyone):** only these, silently, on the cushions and seating provided, no personal yoga mats
 
 - Nadi Shuddhi
 - Yoga Namaskar
