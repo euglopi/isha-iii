@@ -53,9 +53,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 
 [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
 
-Aarti: flame waved before a deity in reverence, often with singing; people then pass their hands over it and touch their eyes or head to receive its blessing
-
-Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelling) are the same word, from classical Sanskrit *ārātrika*
+Aarti: flame waved before a deity in reverence, often with singing; people then pass their hands over it and touch their eyes or head to receive its blessing. Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelling) are the same word, from classical Sanskrit *ārātrika*.
 
 ### Linga Bhairavi (Devi) Abode
 
