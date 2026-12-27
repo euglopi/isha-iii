@@ -35,9 +35,12 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 11:50 AM–12:00 PM | Guru Pooja | Everyone |
 | 6:00–7:00 PM, Fri–Sun | Aarti | Everyone |
 | 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
-| 8:00 PM | Closes for water offerings<br><br>Only the [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg) lists the water offerings | Everyone |
+| 8:00 PM | Closes | Everyone |
+| 8:00 PM | Water offerings | Residents, volunteers |
 | 8:30 PM | Reopens | Residents, long-term volunteers (LTV), long-term guests |
 | 10:00 PM | Arati and closing | Residents, volunteers |
+
+"Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
 
 **8:30 AM–8:00 PM, practices inside the Abode (everyone):** only these, silently, on cushions and seating provided, no personal yoga mats
 
