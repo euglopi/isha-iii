@@ -1,6 +1,6 @@
 # Sources
 
-The guide pages are built from these handouts, signs and notices at Isha Institute of Inner-sciences (iii), photographed in December 2026. Click any photo to open it full size. See also [Open questions](open-questions.md).
+The guide pages are built from these handouts, signs and notices at Isha Institute of Inner-sciences (iii), photographed in December 2026. Click any photo to open it full size. See also [Source conflicts](source-conflicts.md).
 
 ## Daily schedules
 
@@ -41,6 +41,7 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 
 **Programs flyer, December – March**
 [![Programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)
+[![Posted copy, pen stroke before 2:40 PM](photos/2026-12-24-programs-flyer-corrected-copy.jpg)](photos/2026-12-24-programs-flyer-corrected-copy.jpg)
 
 **Cedar, behind Adiyogi Abode: Cedar Hall yoga classroom, neem and turmeric balls** (Dec 24, 2026)
 [![Door](photos/2026-12-24-cedar-door.jpg)](photos/2026-12-24-cedar-door.jpg)
