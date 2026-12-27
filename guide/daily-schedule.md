@@ -14,7 +14,7 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 | 2:00–2:45 PM | Break, snack, Shoonya | Volunteers | Kitchen, yoga classrooms |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing | Everyone | Lower Abode Classroom |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers | Mahima field, campus sports facilities |
-| 5:00–6:00 PM | Shower and practices | Volunteers |  |
+| 5:00–6:00 PM | Shower and practices | Volunteers | Yoga classrooms |
 | 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 10:00 PM | Bedtime | Residents, volunteers |  |
 
