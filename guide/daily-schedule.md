@@ -8,7 +8,7 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 
 | Time | What | For | Where |
 | --- | --- | --- | --- |
-| 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
+| 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 11:00–11:45 AM | Aumkar Meditation | Everyone | Lower Abode Classroom |
 | 12:10–12:35 PM | Yoga Namaskar | Everyone | Lower Abode Classroom |
 | 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Residents, volunteers | Lower Abode Classroom |
@@ -16,7 +16,7 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing | Everyone | Lower Abode Classroom |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers |  |
 | 5:00–6:00 PM | Shower and practices | Volunteers |  |
-| 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
+| 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 10:00 PM | Bedtime | Residents, volunteers |  |
 
 Aumkar Meditation, Yoga Namaskar and Yoga & Meditation for Mental Wellbeing are for ages 7+
@@ -69,7 +69,7 @@ Devi offerings are available for purchase at the Abode reception
 | Time | What | For | Where |
 | --- | --- | --- | --- |
 | 9:45–10:45 AM, Saturday | Shambhavi practice corrections (completion of Shambhavi Mahamudra Kriya required) | Everyone | Lower Abode Classroom |
-| 10:00 AM–3:00 PM | Brunch | Everyone | Biksha 1 (residents, guests); Biksha 2 (program participants) |
+| 10:00 AM–3:00 PM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 1:00–2:00 PM | Guided hike | Everyone | Starts at the Welcome Center |
 | 3:15–4:15 PM | Living Isha presentation and tour | Everyone | Lower Abode Classroom |
 | 6:00–7:00 PM, Fri–Sun | Aarti | Everyone | Adiyogi Abode |
