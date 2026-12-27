@@ -35,13 +35,15 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 8:30 AM | Opens | Everyone |
 | 11:50 AM–12:00 PM | Guru Pooja | Everyone |
 | 6:00–7:00 PM, Fri–Sun | Aarti (fire offering) | Everyone |
-| 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
+| 6:20–6:40 PM | Guru Pooja, Aarti, Presence | Everyone |
 | 8:00 PM | Closes | Everyone |
 | 8:00 PM | Water offerings | Residents, volunteers |
 | 8:30 PM | Reopens | Residents, volunteers |
-| 10:00 PM | Arati and closing | Residents, volunteers |
+| 10:00 PM | Aarti and closing | Residents, volunteers |
 
 [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
+
+Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelling) are the same word, from classical Sanskrit *ārātrika*
 
 "Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
 
@@ -65,7 +67,7 @@ Devi offerings are available for purchase at the Abode reception
 | 12:40 PM | Afternoon Abhishekam | Everyone |
 | 1:20 PM | Temple closes | Everyone |
 | 4:20 PM | Temple reopens | Everyone |
-| 7:40 PM | Evening Abhishekam, then Shayana Arathi\* | Everyone |
+| 7:40 PM | Evening Abhishekam, then Shayana Aarti\* | Everyone |
 | 8:20 PM | Temple closes | Everyone |
 
 [Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
