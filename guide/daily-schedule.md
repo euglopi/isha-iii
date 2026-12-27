@@ -36,7 +36,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
 | 8:00 PM | Closes | Everyone |
 | 8:00 PM | Water offerings | Residents, volunteers |
-| 8:30 PM | Reopens | Residents, long-term volunteers (LTV), long-term guests |
+| 8:30 PM | Reopens | Residents, volunteers |
 | 10:00 PM | Arati and closing | Residents, volunteers |
 
 "Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
