@@ -46,10 +46,10 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 **8:30 AM–8:00 PM, silent practices inside Abode (everyone):** only these, on cushions and seating provided, no personal yoga mats
 
 - [Nadi Shuddhi](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/yoga-videos/peace)
-- Yoga Namaskar
+- [Yoga Namaskar](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga/processess-and-offerings/yoga-namaskar)
 - Sukha Kriya
 - [Samyama](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/samyama)
-- Shoonya
+- [Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation)
 
 [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
 
