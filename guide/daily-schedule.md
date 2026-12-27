@@ -29,17 +29,19 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | Time | What | For |
 | --- | --- | --- |
 | 5:00 AM | Opens | Residents, volunteers |
-| 5:30 AM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja) | Residents, volunteers |
+| 5:30 AM | Guru Pooja | Residents, volunteers |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
 | 6:00–8:30 AM | Practices inside Abode or on the bricks | Residents, volunteers |
 | 8:30 AM | Opens | Everyone |
-| 11:50 AM–12:00 PM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja) | Everyone |
+| 11:50 AM–12:00 PM | Guru Pooja | Everyone |
 | 6:00–7:00 PM, Fri–Sun | Aarti (fire offering) | Everyone |
-| 6:20–6:40 PM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja), Arati, Presence | Everyone |
+| 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
 | 8:00 PM | Closes | Everyone |
 | 8:00 PM | Water offerings | Residents, volunteers |
 | 8:30 PM | Reopens | Residents, volunteers |
 | 10:00 PM | Arati and closing | Residents, volunteers |
+
+[Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
 
 "Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
 
@@ -63,12 +65,12 @@ Devi offerings are available for purchase at the Abode reception
 | 12:40 PM | Afternoon Abhishekam | Everyone |
 | 1:20 PM | Temple closes | Everyone |
 | 4:20 PM | Temple reopens | Everyone |
-| 7:40 PM | Evening Abhishekam, then Shayana Arathi | Everyone |
+| 7:40 PM | Evening Abhishekam, then Shayana Arathi\* | Everyone |
 | 8:20 PM | Temple closes | Everyone |
 
-[Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
+\*End-of-day chant offered to Linga Bhairavi
 
-Shayana Arathi: chant offered to Linga Bhairavi at end of day
+[Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
 
 ## Weekends
 
