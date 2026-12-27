@@ -30,7 +30,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 5:00 AM | Opens | Residents, volunteers |
 | 5:30 AM | Guru Pooja | Residents, volunteers |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
-| 6:00–8:30 AM | Sadhana (spiritual practice), inside the Abode or on the bricks | Residents, volunteers |
+| 6:00–8:30 AM | Sadhana (spiritual practice), inside Abode or on the bricks | Residents, volunteers |
 | 8:30 AM | Opens | Everyone |
 | 11:50 AM–12:00 PM | Guru Pooja | Everyone |
 | 6:00–7:00 PM, Fri–Sun | Aarti | Everyone |
@@ -42,7 +42,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 
 "Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
 
-**8:30 AM–8:00 PM, practices inside the Abode (everyone):** only these, silently, on cushions and seating provided, no personal yoga mats
+**8:30 AM–8:00 PM, practices inside Abode (everyone):** only these, silently, on cushions and seating provided, no personal yoga mats
 
 - Nadi Shuddhi
 - Yoga Namaskar
