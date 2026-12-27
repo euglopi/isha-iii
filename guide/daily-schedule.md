@@ -47,7 +47,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 
 - [Nadi Shuddhi](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/yoga-videos/peace)
 - [Yoga Namaskar](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga/processess-and-offerings/yoga-namaskar)
-- Sukha Kriya
+- Sukha Kriya (alternate-nostril breathing)
 - [Samyama](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/samyama)
 - [Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation)
 
