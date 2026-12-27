@@ -66,6 +66,8 @@ Devi offerings are available for purchase at the Abode reception
 | 7:40 PM | Evening Abhishekam, then SOI offering and Shayana Arathi | Everyone |
 | 8:20 PM | Temple closes | Everyone |
 
+[Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
+
 ## Weekends
 
 | Time | What | For | Where |
