@@ -12,8 +12,8 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 | --- | --- | --- | --- |
 | 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 11:00–11:45 AM | [Aumkar Meditation](https://isha.sadhguru.org/us/en/yoga-meditation/aumkar-meditation)\* | Everyone | Lower Abode Classroom |
-| 12:10–12:35 PM | Yoga Namaskar\* | Everyone | Lower Abode Classroom |
-| 2:00–2:45 PM | Break, snack, Shoonya | Volunteers | Kitchen, yoga classrooms |
+| 12:10–12:35 PM | [Yoga Namaskar](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga/processess-and-offerings/yoga-namaskar)\* | Everyone | Lower Abode Classroom |
+| 2:00–2:45 PM | Break, snack, [Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation) | Volunteers | Kitchen, yoga classrooms |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing\* | Everyone | Lower Abode Classroom |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers | Mahima field, campus sports facilities |
 | 5:00–6:00 PM | Shower and practices | Volunteers | Yoga classrooms |
