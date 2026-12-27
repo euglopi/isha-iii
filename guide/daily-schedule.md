@@ -63,12 +63,10 @@ Devi offerings are available for purchase at the Abode reception
 | 12:40 PM | Afternoon Abhishekam | Everyone |
 | 1:20 PM | Temple closes | Everyone |
 | 4:20 PM | Temple reopens | Everyone |
-| 7:40 PM | Evening Abhishekam, then SOI offering and Shayana Arathi | Everyone |
+| 7:40 PM | Evening Abhishekam, then Shayana Arathi | Everyone |
 | 8:20 PM | Temple closes | Everyone |
 
 [Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
-
-[SOI (Sounds of Isha)](https://isha.sadhguru.org/en/sadhguru/mission/sounds-of-isha): music by Isha's volunteer musicians, to help people become receptive
 
 Shayana Arathi: chant offered to Linga Bhairavi at end of day, just before temple closes
 
