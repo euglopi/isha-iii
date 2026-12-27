@@ -11,7 +11,6 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 | 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 11:00–11:45 AM | Aumkar Meditation | Everyone | Lower Abode Classroom |
 | 12:10–12:35 PM | Yoga Namaskar | Everyone | Lower Abode Classroom |
-| 1:30–2:30 PM<br><br>Only the [residents' schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg) lists it | Isha Kriya | Residents, volunteers | Lower Abode Classroom |
 | 2:00–2:45 PM | Break, snack, Shoonya | Volunteers | Kitchen, yoga classrooms |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing | Everyone | Lower Abode Classroom |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers |  |
