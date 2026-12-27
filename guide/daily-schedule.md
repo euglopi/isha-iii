@@ -43,7 +43,7 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 
 "Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
 
-**8:30 AM–8:00 PM, practices inside Abode (everyone):** only these, silently, on cushions and seating provided, no personal yoga mats
+**8:30 AM–8:00 PM, silent practices inside Abode (everyone):** only these, on cushions and seating provided, no personal yoga mats
 
 - Nadi Shuddhi
 - Yoga Namaskar
