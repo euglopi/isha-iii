@@ -88,7 +88,6 @@ Devi offerings are available for purchase at the Abode reception
 ## For volunteers and residents
 
 - **Mandatory orientation:** sign up at the Welcome Center as soon as you arrive; attend within your first two weeks
-- **Living Isha webinars** (online): 2nd Thursday of the month, 8:00 PM, and 4th Sunday, 7:00 PM
 - **Video orientation (volunteers):** two parts, required, in Video Orientation Classroom, behind Lower Abode Classroom; part two is Sunday 8:00 PM
 - **Monday 8:00 PM:** team meeting to learn your volunteer team for the week and meet coordinators
 - **Volunteering (karma sadhana):** follows your team's schedule
