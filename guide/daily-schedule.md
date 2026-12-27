@@ -29,13 +29,13 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | Time | What | For |
 | --- | --- | --- |
 | 5:00 AM | Opens | Residents, volunteers |
-| 5:30 AM | Guru Pooja | Residents, volunteers |
+| 5:30 AM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja) | Residents, volunteers |
 | 5:40–6:00 AM | Chant (Aum Namah Shivaya) | Residents, volunteers |
 | 6:00–8:30 AM | Practices inside Abode or on the bricks | Residents, volunteers |
 | 8:30 AM | Opens | Everyone |
-| 11:50 AM–12:00 PM | Guru Pooja | Everyone |
-| 6:00–7:00 PM, Fri–Sun | Aarti | Everyone |
-| 6:20–6:40 PM | Guru Pooja, Arati, Presence | Everyone |
+| 11:50 AM–12:00 PM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja) | Everyone |
+| 6:00–7:00 PM, Fri–Sun | Aarti (fire offering) | Everyone |
+| 6:20–6:40 PM | [Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja), Arati, Presence | Everyone |
 | 8:00 PM | Closes | Everyone |
 | 8:00 PM | Water offerings | Residents, volunteers |
 | 8:30 PM | Reopens | Residents, volunteers |
@@ -68,7 +68,7 @@ Devi offerings are available for purchase at the Abode reception
 
 [Abhishekam](https://isha.sadhguru.org/linga-bhairavi/us/en/rituals/devi-abhishekam): 11 offerings made to Devi with gratitude, seeking her grace
 
-Shayana Arathi: chant offered to Linga Bhairavi at end of day, just before temple closes
+Shayana Arathi: chant offered to Linga Bhairavi at end of day
 
 ## Weekends
 
@@ -78,7 +78,7 @@ Shayana Arathi: chant offered to Linga Bhairavi at end of day, just before templ
 | 10:00 AM–3:00 PM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 1:00–2:00 PM | Guided hike | Everyone | Starts at the Welcome Center |
 | 3:15–4:15 PM | Living Isha presentation and tour | Everyone | Lower Abode Classroom |
-| 6:00–7:00 PM, Fri–Sun | Aarti | Everyone | Adiyogi Abode |
+| 6:00–7:00 PM, Fri–Sun | Aarti (fire offering) | Everyone | Adiyogi Abode |
 | Some Sundays | Bonfire, announced in the campus group | Residents, volunteers |  |
 
 ## For volunteers and residents
