@@ -2,6 +2,8 @@
 
 All times Central. Opening hours of the campus and shop are on [Campus and programs](campus-and-programs.md#opening-hours).
 
+"Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
+
 ## Every day
 
 ### Campus
@@ -41,12 +43,6 @@ Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon 
 | 8:30 PM | Reopens | Residents, volunteers |
 | 10:00 PM | Aarti and closing | Residents, volunteers |
 
-[Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
-
-Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelling) are the same word, from classical Sanskrit *ārātrika*
-
-"Residents, volunteers" includes Short-Term Kshetragna (STK) participants and long-term guests
-
 **8:30 AM–8:00 PM, silent practices inside Abode (everyone):** only these, on cushions and seating provided, no personal yoga mats
 
 - Nadi Shuddhi
@@ -54,6 +50,10 @@ Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelli
 - Sukha Kriya
 - Samyama
 - Shoonya
+
+[Guru Pooja](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja): chants and offerings made to a lamp representing all great masters
+
+Aarti or Arti (Hindi), Arati (Sanskrit, Kannada) and Arathi (South Indian spelling) are the same word, from classical Sanskrit *ārātrika*
 
 ### Linga Bhairavi (Devi) Abode
 
