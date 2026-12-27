@@ -7,7 +7,6 @@ Where handouts, signs or Isha teams disagree, every version is listed here with 
 | # | Topic | What each source says | Pages |
 | --- | --- | --- | --- |
 | <a id="s7"></a>S7 | Midday Devi Abhishekam | 12:40 PM: [Devi Abode schedule](devi-abode-schedule-2026-12-23.md), volunteer schedule, visitor schedule. 2:40 PM: [programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg) | Daily schedule |
-| <a id="s10"></a>S10 | Linga Bhairavi opening | 6:30 AM: [Devi Abode schedule](devi-abode-schedule-2026-12-23.md), volunteer schedule. 8:30 AM: visitor schedule, programs flyer | Daily schedule |
 
 ## Rides
 
