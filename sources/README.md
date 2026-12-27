@@ -42,7 +42,7 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 **Programs flyer, December – March**
 [![Programs flyer](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)](photos/2026-12-13-programs-flyer-dec-to-mar.jpg)
 
-**Cedar Hall, behind Adiyogi Abode: yoga room, neem and turmeric balls** (Dec 24, 2026)
+**Cedar, behind Adiyogi Abode: Cedar Hall yoga classroom, neem and turmeric balls** (Dec 24, 2026)
 [![Door](photos/2026-12-24-cedar-door.jpg)](photos/2026-12-24-cedar-door.jpg)
 [![Behind Adiyogi Abode](photos/2026-12-24-cedar-behind-adiyogi.jpg)](photos/2026-12-24-cedar-behind-adiyogi.jpg)
 [![Entrance sign](photos/2026-12-24-cedar-entrance-sign.jpg)](photos/2026-12-24-cedar-entrance-sign.jpg)
