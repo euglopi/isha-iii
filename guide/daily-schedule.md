@@ -27,7 +27,7 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 - 5:00–8:30 AM: Lower Abode Classroom
 - 8:30 AM–8:00 PM: Magnolia A (in Magnolia), except when signs there say otherwise
 
-Yoga classrooms include Magnolia A, Malli, Parijata and Cedar Hall (Cedar, 2nd floor)
+Other yoga classrooms, where programs are held: Malli, Parijata and Cedar Hall (Cedar, 2nd floor)
 
 Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon tag) and part-time volunteers (green tag); buy at the Welcome Center, for the same day only
 
