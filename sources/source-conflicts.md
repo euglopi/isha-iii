@@ -10,6 +10,7 @@ Sources named below: [visitor sign](photos/2026-12-13-visitor-daily-schedule-sig
 | --- | --- | --- | --- |
 | <a id="s11"></a>S11 | Nooga Taxi fare, Chattanooga airport | About $98 a trip: [Isha's travel page](https://isha.sadhguru.org/us-en/isha-usa/) (read Dec 21, 2026)<br><br>$108: [Isha's drivers list](photos/2026-12-21-isha-drivers-list.jpg) (Dec 2026) | [Contacts and links](../guide/contacts-and-links.md) |
 | <a id="s15"></a>S15 | Guru Pooja training length | 4 days: residents' schedule page, [Isha's US Guru Pooja page](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja) (read Dec 27, 2026)<br><br>Jan 29–31, 3 days: programs flyer | [Rules and customs](../guide/rules-and-customs.md), [Upcoming events](../guide/upcoming-events.md) |
+| <a id="s18"></a>S18 | Day visitor parking and P2 | Triangle lot is "Day visitor parking", P2 is a separate lot nearer the entrance: [campus map card](photos/2026-12-24-campus-map-card.jpg), with a newer section taped on<br><br>Triangle lot is P2, visitor parking: [campus map sign](photos/2026-12-13-campus-map-closeup.jpg) | [Campus and programs](../guide/campus-and-programs.md#campus-map) |
 
 ## Settled
 

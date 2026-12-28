@@ -49,6 +49,7 @@ Visitor Wi-Fi: network "Visitors", password "visitors"
 | — | Oak, Aspen, Pine, Spruce | Small buildings just behind Adiyogi Abode |
 | — | Waterfall Trail | Trailhead |
 | P1–P4 | Drop-off & handicap, Visitor, Event, Event overflow parking | Parking |
+| — | Day visitor parking | Triangle lot on Isha Lane, on left before Welcome Center<br><br>The [map card](../sources/photos/2026-12-24-campus-map-card.jpg) labels it "Day visitor parking" and shows P2 as a separate lot nearer the entrance<br><br>The [campus sign](../sources/photos/2026-12-13-campus-map-closeup.jpg) labels it P2, visitor parking |
 
 ## Programs and offerings
 
