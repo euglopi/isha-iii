@@ -13,10 +13,10 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 | 10:00–11:30 AM | Brunch | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 11:00–11:45 AM | [Aumkar Meditation](https://isha.sadhguru.org/us/en/yoga-meditation/aumkar-meditation)\* | Everyone | Lower Abode Classroom |
 | 12:10–12:35 PM | [Yoga Namaskar](https://isha.sadhguru.org/en/center/consecrated-spaces/adiyogi-abode-of-yoga/processess-and-offerings/yoga-namaskar)\* | Everyone | Lower Abode Classroom |
-| 2:00–2:45 PM | Break, snack, [Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation) | Volunteers | Kitchen, yoga classrooms |
+| 2:00–2:45 PM | Break, snack, [Shoonya](https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation) | Volunteers | Kitchen, Magnolia A |
 | 2:15–3:00 PM | Yoga & Meditation for Mental Wellbeing\* | Everyone | Lower Abode Classroom |
 | 4:00–5:00 PM | Games or walk | Residents, volunteers | Mahima field, campus sports facilities |
-| 5:00–6:00 PM | Shower and practices | Volunteers | Yoga classrooms |
+| 5:00–6:00 PM | Shower and practices | Volunteers | Magnolia A |
 | 7:00–8:00 PM | Dinner | Everyone | Biksha 1 (program participants); Biksha 2 (residents, guests) |
 | 10:00 PM | Bedtime | Residents, volunteers |  |
 
@@ -27,7 +27,7 @@ All times Central. Opening hours of the campus and shop are on [Campus and progr
 - 5:00–8:30 AM: Lower Abode Classroom
 - 8:30 AM–8:00 PM: Magnolia A (in Magnolia), except when signs there say otherwise
 
-Other yoga classrooms, where programs are held: Malli, Parijata and Cedar Hall (Cedar, 2nd floor)
+Other yoga classrooms, for programs only: Malli, Parijata and Cedar Hall (Cedar, 2nd floor)
 
 Meal tickets: needed by day visitors (wristband), Living Isha residents (maroon tag) and part-time volunteers (green tag); buy at the Welcome Center, for the same day only
 
