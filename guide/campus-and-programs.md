@@ -25,8 +25,6 @@ Adiyogi Abode and Linga Bhairavi (Devi) Abode hours are on the [Daily schedule](
 
 ![Campus map card with building names](../sources/photos/2026-12-24-campus-map-card.jpg)
 
-Visitor Wi-Fi: network "Visitors", password "visitors"
-
 | # | Place | Type |
 | --- | --- | --- |
 | 1 | Welcome Center & Gift Shop | Meeting point |
