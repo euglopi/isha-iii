@@ -37,7 +37,7 @@ Visitor Wi-Fi: network "Visitors", password "visitors"
 | 5 | Rejuvenation Cabins | Accommodation |
 | 6 | Rejuvenation Suites | Accommodation |
 | 7 | Laurel (A, B, C) | Accommodation |
-| 8 | Lodges (Hickory-A, Maple-B, Magnolia-C, Poplar-D) | Accommodation |
+| 8 | Lodges (Hickory-A, Maple-B, Magnolia-C, Poplar-D) | Accommodation; Magnolia A in Magnolia (yoga classroom) |
 | 9 | Apartments (Sampige-A, Mahilam-B, Samanthi-C) | Accommodation |
 | 10 | Mahima | Program hall |
 | 11 | Malli | Program hall |
