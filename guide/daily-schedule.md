@@ -93,8 +93,8 @@ Devi offerings are available for purchase at the Abode reception
 ## For volunteers and residents
 
 - **Mandatory orientation:** sign up at the Welcome Center as soon as you arrive; attend within your first two weeks
-- **Video orientation (volunteers):** two parts, required, in lower Abode Video Orientation Classroom (behind primary Lower Abode Classroom); part two is Sunday 8:00 PM
-- **Monday 8:00 PM:** team meeting in Video Orientation Classroom to learn your volunteer team for the week and meet coordinators
+- **Video orientation (volunteers):** two parts, required, in Abode Webinar Room (lower Abode, behind primary Lower Abode Classroom); part two is Sunday 8:00 PM
+- **Monday 8:00 PM:** team meeting in Abode Webinar Room to learn your volunteer team for the week and meet coordinators
 - **Volunteering (karma sadhana):** follows your team's schedule
 
 Sources: [meal tickets sign](../sources/photos/2026-12-24-meal-tickets-sign.jpg), [free yoga and meditation sessions sign](../sources/photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg), [Devi Abode schedule](../sources/devi-abode-schedule-2026-12-23.md), [visitor schedule](../sources/photos/2026-12-13-visitor-daily-schedule-sign.jpg), [volunteer schedule](../sources/photos/2026-12-13-volunteer-daily-schedule-and-guidelines.jpg), [ashram schedule](../sources/photos/2026-12-13-ashram-daily-schedule-closeup.jpg), [meal timings](../sources/photos/2026-12-13-meal-timings-sign.jpg), [check-in screen](../sources/photos/2026-12-13-welcome-kiosk-checkin-screen.jpg), [programs flyer](../sources/photos/2026-12-13-programs-flyer-dec-to-mar.jpg), [volunteer guidelines](../sources/photos/2026-12-13-volunteer-guidelines-medical-driving-phones.jpg), [Living Isha website](https://isha.sadhguru.org/en/center/isha-institute-inner-sciences/living-isha) and [Adiyogi visitor info](https://isha.sadhguru.org/us/en/center/consecrated-spaces/adiyogi-abode-of-yoga/visitor-info) (Dec 2026).
