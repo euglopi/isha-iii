@@ -70,7 +70,13 @@ Dated events are on [Upcoming events](upcoming-events.md). Dates change, so chec
 
 Daily times are on the [Daily schedule](daily-schedule.md). Ask at the Abode reception to learn more.
 
-[Sambrani](https://isha.sadhguru.org/en/wisdom/article/burning-incense-stick-benefits): benzoin resin incense, burned for its fragrant smoke during poojas (rituals)
+**Sambrani**, benzoin resin incense burned for its fragrant smoke
+
+- When: poojas (rituals), auspicious events, illness, and up to 12 days after a death
+- What it does, [according to Sadhguru](https://isha.sadhguru.org/en/wisdom/article/burning-incense-stick-benefits): purifies and enlivens the air, and kills some bacteria in air and on surfaces
+- Research: Isha cites none. A [university study in Saudi Arabia](https://www.ijmrhs.com/medical-research/effect-of-benzoin-resin-fumes-on-indoor-environmental-microbes-and-bacterial-isolates-from-patients-in-dawadmi-ksa.pdf) found fewer airborne microbes after burning benzoin
+- How: with [Isha Life's cups](https://ishalife.sadhguru.org/in/handmade-dasangam-with-cow-dung-cups-12-pcs), tilt cup and light it, fill with powder, then blow out flame
+- Care: use natural resin, not chemical incense, and don't overdo it. Air out the room: [incense smoke](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345624/) can irritate skin and nose and aggravate asthma
 
 **Adiyogi Abode**
 
