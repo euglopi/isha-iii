@@ -70,6 +70,8 @@ Dated events are on [Upcoming events](upcoming-events.md). Dates change, so chec
 
 Daily times are on the [Daily schedule](daily-schedule.md). Ask at the Abode reception to learn more.
 
+[Sambrani](https://isha.sadhguru.org/en/wisdom/article/burning-incense-stick-benefits): benzoin resin incense, burned for its fragrant smoke during poojas (rituals)
+
 **Adiyogi Abode**
 
 - Special processes for every stage of life, from birth to death: [isha.us/abodeprocess](https://isha.us/abodeprocess)
