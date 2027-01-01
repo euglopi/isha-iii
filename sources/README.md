@@ -17,6 +17,10 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 **Free Yoga & Meditation Sessions** (sign, Dec 24, 2026)
 [![Free yoga and meditation sessions](photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg)](photos/2026-12-24-free-yoga-meditation-sessions-sign.jpg)
 
+**Lower Abode Classroom sign, practice hours** (Jan 1, 2027)
+
+[![Lower Abode Classroom sign](photos/2027-01-01-lower-abode-classroom-sign.jpg)](photos/2027-01-01-lower-abode-classroom-sign.jpg)
+
 **Devi Abode schedule** (shared Dec 23, 2026): [text](devi-abode-schedule-2026-12-23.md)
 
 **Meal Timings** (sign)
