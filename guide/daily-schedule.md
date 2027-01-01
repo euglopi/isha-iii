@@ -93,7 +93,7 @@ Devi offerings are available for purchase at the Abode reception
 ## For volunteers and residents
 
 - **Mandatory orientation:** sign up at the Welcome Center as soon as you arrive; attend within your first two weeks
-- **Video orientation (volunteers):** two parts, required, in Abode Webinar Room (lower Abode, behind primary Lower Abode Classroom); part two is Sunday 8:00 PM
+- **Video orientation (volunteers):** two parts, required, in Abode Webinar Room (back of Abode building, around right side; go past Lower Abode Classroom and the locked second door); part two is Sunday 8:00 PM
 - **Monday 8:00 PM:** team meeting in Abode Webinar Room to learn your volunteer team for the week and meet coordinators
 - **Volunteering (karma sadhana):** follows your team's schedule
 
