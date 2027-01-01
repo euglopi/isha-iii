@@ -21,6 +21,10 @@ The guide pages are built from these handouts, signs and notices at Isha Institu
 
 [![Lower Abode Classroom sign](photos/2027-01-01-lower-abode-classroom-sign.jpg)](photos/2027-01-01-lower-abode-classroom-sign.jpg)
 
+**Abode Webinar Room door** (Jan 1, 2027)
+
+[![Abode Webinar Room door](photos/2027-01-01-abode-webinar-room-door.jpg)](photos/2027-01-01-abode-webinar-room-door.jpg)
+
 **Devi Abode schedule** (shared Dec 23, 2026): [text](devi-abode-schedule-2026-12-23.md)
 
 **Meal Timings** (sign)
